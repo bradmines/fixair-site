@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { PHONE, PHONE_HREF, EMAIL, EMAIL_HREF } from '../constants'
 
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mgojkqza'
+const FORM_ENDPOINT = 'https://www.fixairheatandcool.ca/api/contact'
 
 const SERVICE_OPTIONS = [
   'Furnace repair or replacement',
@@ -17,7 +17,7 @@ const SERVICE_OPTIONS = [
 
 export default function Contact() {
   const [contactMethod, setContactMethod] = useState('phone')
-  const [form, setForm] = useState({ name: '', phone: '', email: '', service: '', message: '' })
+  const [form, setForm] = useState({ name: '', phone: '', email: '', service: '', message: '', company: '' })
   const [submitted, setSubmitted] = useState(false)
   const [submitting, setSubmitting] = useState(false)
   const [submitError, setSubmitError] = useState('')
@@ -50,7 +50,7 @@ export default function Contact() {
     setSubmitting(true)
     setSubmitError('')
     try {
-      const res = await fetch(FORMSPREE_ENDPOINT, {
+      const res = await fetch(FORM_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
@@ -60,6 +60,7 @@ export default function Contact() {
           email: form.email,
           service: form.service,
           message: form.message,
+          company: form.company,
           _subject: `New website lead from ${form.name}`,
         }),
       })
@@ -163,7 +164,7 @@ export default function Contact() {
                   <a href={PHONE_HREF} className="font-bold text-brand-orange">{PHONE}</a>.
                 </p>
                 <button
-                  onClick={() => { setSubmitted(false); setSubmitError(''); setForm({ name: '', phone: '', email: '', service: '', message: '' }); setErrors({}) }}
+                  onClick={() => { setSubmitted(false); setSubmitError(''); setForm({ name: '', phone: '', email: '', service: '', message: '', company: '' }); setErrors({}) }}
                   className="mt-6 text-sm text-white hover:underline font-semibold"
                 >
                   Send another message
@@ -180,7 +181,20 @@ export default function Contact() {
                     : 'Leave your email and Tom will get back to you promptly.'}
                 </p>
 
-                <form onSubmit={handleSubmit} noValidate className="space-y-4">
+                <form onSubmit={handleSubmit} noValidate className="relative space-y-4">
+                  {/* Honeypot: hidden from people, bots often fill it. */}
+                  <div aria-hidden="true" className="absolute w-px h-px p-0 -m-px overflow-hidden whitespace-nowrap border-0">
+                    <label htmlFor="company">Company</label>
+                    <input
+                      id="company"
+                      name="company"
+                      type="text"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      value={form.company}
+                      onChange={handleChange}
+                    />
+                  </div>
                   {/* Name */}
                   <div>
                     <label className="block text-sm font-semibold text-blue-100/80 mb-1.5" htmlFor="name">

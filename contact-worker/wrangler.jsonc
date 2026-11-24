@@ -1,0 +1,10 @@
+{
+  "name": "fixair-contact",
+  "main": "index.js",
+  "compatibility_date": "2026-11-24",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "www.fixairheatandcool.ca/api/contact*", "zone_name": "fixairheatandcool.ca" },
+    { "pattern": "fixairheatandcool.ca/api/contact*", "zone_name": "fixairheatandcool.ca" }
+  ]
+}
