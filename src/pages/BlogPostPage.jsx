@@ -192,7 +192,7 @@ export default function BlogPostPage({ post }) {
                     </div>
                   </div>
                   <p className="text-sm text-gray-600 leading-relaxed">
-                    Tom is the owner and technician behind FixAir — a residential-only HVAC company serving Niagara homeowners.
+                    Tom is the owner and technician behind FixAir, a residential-only HVAC company serving Niagara homeowners.
                   </p>
                   <a href={PHONE_HREF} className="mt-4 flex items-center justify-center gap-2 bg-brand-orange text-white font-bold text-sm px-4 py-2.5 rounded-lg hover:bg-brand-orange-dark transition-colors">
                     <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">

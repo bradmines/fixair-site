@@ -242,13 +242,13 @@ export const services = [
     intro:
       "A furnace that quits at 2 a.m. in February is not a next-business-day problem. Tom answers the emergency line himself, 24/7, for no-heat and no-cooling calls across Welland, St. Catharines, Niagara Falls and the surrounding area.",
     body: [
-      "When a heating system fails in the middle of a Niagara cold snap, the clock matters. Indoor temperatures drop fast in older, less-insulated homes, and once you get near freezing you are no longer just uncomfortable \u2014 you are risking burst pipes and thousands in water damage. That is why FixAir keeps a genuine 24/7 emergency line rather than an answering service that books you in for Tuesday.",
+      "When a heating system fails in the middle of a Niagara cold snap, the clock matters. Indoor temperatures drop fast in older, less-insulated homes, and once you get near freezing you are no longer just uncomfortable. You are risking burst pipes and thousands in water damage. That is why FixAir keeps a genuine 24/7 emergency line rather than an answering service that books you in for Tuesday.",
       "You call 905-732-2791 and you reach Tom, the licensed technician who will actually be doing the work. He will talk you through what to check before he leaves the shop, because a surprising number of no-heat calls come down to a tripped breaker, a switched-off service switch, a clogged filter or a thermostat with dead batteries. If it turns out you can fix it yourself in five minutes, he will tell you that instead of charging you for a visit.",
-      "If it is a real failure, Tom arrives with the parts that fail most often on the systems common in this region \u2014 igniters, flame sensors, pressure switches, capacitors, control boards and blower motors \u2014 so most emergency calls are resolved in a single visit. If a component has to be ordered, he will get you safe heat in the meantime and be straight with you about the timeline.",
+      "If it is a real failure, Tom arrives with the parts that fail most often on the systems common in this region (igniters, flame sensors, pressure switches, capacitors, control boards and blower motors), so most emergency calls are resolved in a single visit. If a component has to be ordered, he will get you safe heat in the meantime and be straight with you about the timeline.",
       "Summer emergencies get the same treatment. A dead air conditioner during a humid Niagara heatwave is a genuine health issue for infants, older adults and anyone with a respiratory condition, and those calls are treated as urgent, not as a scheduling inconvenience.",
     ],
     highlights: [
-      '24/7 emergency phone line \u2014 you reach Tom, not a call centre',
+      '24/7 emergency phone line. You reach Tom, not a call centre',
       'No-heat and no-cooling priority response',
       'Free phone triage before anyone is dispatched',
       'Common failure parts carried on the truck',
@@ -262,7 +262,7 @@ export const services = [
       },
       {
         q: 'Do you charge extra for after-hours calls?',
-        a: "After-hours emergency work does carry a higher rate than a scheduled weekday visit, which is standard in the trade. What is not standard is being surprised by it \u2014 Tom quotes you the rate on the phone before he is dispatched, so you can decide whether it can safely wait until morning.",
+        a: "After-hours emergency work does carry a higher rate than a scheduled weekday visit, which is standard in the trade. What is not standard is being surprised by it. Tom quotes you the rate on the phone before he is dispatched, so you can decide whether it can safely wait until morning.",
       },
       {
         q: 'What should I check before calling?',
@@ -274,7 +274,7 @@ export const services = [
       },
       {
         q: 'Should I keep using my furnace if it is short-cycling?',
-        a: "If a furnace repeatedly starts and shuts down, it is usually a safety control doing its job \u2014 a blocked flue, an overheating heat exchanger or a failing sensor. Repeatedly resetting it can be dangerous. Shut it off and call.",
+        a: "If a furnace repeatedly starts and shuts down, it is usually a safety control doing its job: a blocked flue, an overheating heat exchanger or a failing sensor. Repeatedly resetting it can be dangerous. Shut it off and call.",
       },
     ],
   },

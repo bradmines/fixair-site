@@ -34,7 +34,7 @@ const testimonials = [
     name: 'Angela J.',
     stars: 5,
     age: '10 months ago',
-    quote: 'Friendly, honest, and good service. Would highly recommend this company to help fix your Air/heating issues. Tom is great — would overall highly recommend for anyone with future issues with their AC/furnace!',
+    quote: 'Friendly, honest, and good service. Would highly recommend this company to help fix your Air/heating issues. Tom is great, would overall highly recommend for anyone with future issues with their AC/furnace!',
   },
 ]
 

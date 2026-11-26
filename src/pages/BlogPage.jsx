@@ -35,7 +35,7 @@ export default function BlogPage() {
               </span>
             </div>
             <p className="mt-2 text-blue-100/70 text-sm leading-relaxed max-w-2xl">
-              Plain-language advice on heating, cooling, and home comfort from Tom — 25+ years in Niagara.
+              Plain-language advice on heating, cooling, and home comfort from Tom, with 25+ years in Niagara.
             </p>
           </div>
         </section>

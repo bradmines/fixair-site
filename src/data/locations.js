@@ -197,10 +197,10 @@ export const locations = [
       'Residential HVAC across Wainfleet, Long Beach and Winger: propane, oil and gas. Rural specialist, 25+ years. Call 905-732-2791.',
     h1: 'Residential HVAC Services in Wainfleet',
     intro:
-      'Wainfleet homeowners rely on FixAir for dependable furnace, air conditioning and heating service — with fast response for the rural properties that big regional outfits often overlook.',
+      'Wainfleet homeowners rely on FixAir for dependable furnace, air conditioning and heating service, with fast response for the rural properties that big regional outfits often overlook.',
     localDetail: [
       "Wainfleet's rural setting means many homes sit further from the nearest service call, so a heating or cooling breakdown is more than an inconvenience. Tom has spent 25+ years servicing furnaces, air conditioners and ductless systems across south Niagara, and being local to the area means he can get to you quickly.",
-      "You get the same person every time — Tom assesses honestly, works cleanly, and stands behind every job. No rotating crews, no hard sell, just reliable heating and cooling for rural and lakeside homes.",
+      "You get the same person every time. Tom assesses honestly, works cleanly, and stands behind every job. No rotating crews, no hard sell, just reliable heating and cooling for rural and lakeside homes.",
       "From Wainfleet village and the Long Beach shoreline to Chambers Corners, Winger and the farms in between, Tom fits the right system to each property. Rural homes here run their furnace hard through long winters and often benefit from ductless heat pumps, propane furnace service and equipment sized for the demands of country living.",
     ],
     neighbourhoods: ['Wainfleet village', 'Long Beach', 'Chambers Corners', 'Winger', 'Marshville'],
@@ -231,14 +231,14 @@ export const locations = [
       'Just beyond the Niagara border, Haldimand County homeowners count on FixAir for honest furnace and air conditioning repair, installation and service from a local specialist.',
     localDetail: [
       'Haldimand County sits right on Niagara’s doorstep, and its homes face the same humid summers and cold winters. Tom brings 25+ years of residential HVAC experience to the county, handling furnace and AC repair, new installations, and seasonal maintenance for homeowners across the region.',
-      "With FixAir you get a residential-only specialist who does the work himself. That means an honest diagnosis, a fair quote, and clean workmanship — not a rotating cast of technicians or a pushy sales pitch.",
+      "With FixAir you get a residential-only specialist who does the work himself. That means an honest diagnosis, a fair quote, and clean workmanship, not a rotating cast of technicians or a pushy sales pitch.",
       'From Dunnville and Caledonia to Cayuga, Hagersville and the rural properties throughout the county, Tom tailors his recommendations to each home. Many county homes rely on gas or propane furnaces and ductless heat pumps, and he sizes and services equipment to keep them comfortable and efficient year-round.',
     ],
     neighbourhoods: ['Dunnville', 'Caledonia', 'Cayuga', 'Hagersville', 'Jarvis'],
     faqs: [
       {
         q: 'Do you service Haldimand County?',
-        a: 'Yes. Tom serves Haldimand County — including Dunnville, Caledonia, Cayuga and Hagersville — alongside the wider Niagara region.',
+        a: 'Yes. Tom serves Haldimand County (including Dunnville, Caledonia, Cayuga and Hagersville) alongside the wider Niagara region.',
       },
       {
         q: 'What HVAC services do you offer in Haldimand County?',

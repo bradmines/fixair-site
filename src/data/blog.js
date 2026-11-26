@@ -20,7 +20,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "It's the first properly cold morning, the thermostat is calling for heat, and you can hear the furnace running — but the air coming out of the registers is cool. It's one of the most common calls Tom takes once the season turns, and the causes range from a thermostat setting you can change in ten seconds to a safety device doing exactly what it's supposed to do.",
+        text: "It's the first properly cold morning, the thermostat is calling for heat, and you can hear the furnace running, but the air coming out of the registers is cool. It's one of the most common calls Tom takes once the season turns, and the causes range from a thermostat setting you can change in ten seconds to a safety device doing exactly what it's supposed to do.",
       },
       {
         type: "p",
@@ -32,11 +32,11 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "A furnace doesn't produce warm air the instant it starts. It runs through an ignition sequence first — the inducer motor clears the flue, the pressure switch confirms it, the igniter heats up, the burners light, and only once the heat exchanger has warmed does the blower come on. That's usually thirty to sixty seconds from the thermostat calling for heat.",
+        text: "A furnace doesn't produce warm air the instant it starts. It runs through an ignition sequence first: the inducer motor clears the flue, the pressure switch confirms it, the igniter heats up, the burners light, and only once the heat exchanger has warmed does the blower come on. That's usually thirty to sixty seconds from the thermostat calling for heat.",
       },
       {
         type: "p",
-        text: "There's also a short stretch of cool air at the end of every cycle. The blower keeps running after the burners shut off to pull the remaining heat out of the exchanger — that's by design, and it's air that's already given up most of its warmth. If the air is cool for the first minute and the last minute and warm in between, nothing is wrong.",
+        text: "There's also a short stretch of cool air at the end of every cycle. The blower keeps running after the burners shut off to pull the remaining heat out of the exchanger. That's by design, and it's air that's already given up most of its warmth. If the air is cool for the first minute and the last minute and warm in between, nothing is wrong.",
       },
       {
         type: "h2",
@@ -44,7 +44,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "This is the single most common cause, and it isn't a repair. If your thermostat's fan is set to ON rather than AUTO, the blower runs continuously — including through the long stretches when the burners aren't firing. You get room-temperature or slightly cool air out of the vents most of the time, which reads as a broken furnace.",
+        text: "This is the single most common cause, and it isn't a repair. If your thermostat's fan is set to ON rather than AUTO, the blower runs continuously, including through the long stretches when the burners aren't firing. You get room-temperature or slightly cool air out of the vents most of the time, which reads as a broken furnace.",
       },
       {
         type: "p",
@@ -56,7 +56,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "A furnace needs to move a certain volume of air across the heat exchanger to carry the heat away. Restrict that airflow and the exchanger overheats, at which point a high-limit switch shuts the burners down as a safety measure — while leaving the blower running to cool things off. The result is a furnace that's clearly on and clearly blowing cold.",
+        text: "A furnace needs to move a certain volume of air across the heat exchanger to carry the heat away. Restrict that airflow and the exchanger overheats, at which point a high-limit switch shuts the burners down as a safety measure, while leaving the blower running to cool things off. The result is a furnace that's clearly on and clearly blowing cold.",
       },
       {
         type: "p",
@@ -65,10 +65,10 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "A filter that hasn't been changed in months — the most frequent cause by a wide margin, and the cheapest to fix",
-          "A filter that's too restrictive for the system — a very high-MERV filter in a furnace that wasn't designed for it chokes airflow even when it's clean",
+          "A filter that hasn't been changed in months: the most frequent cause by a wide margin, and the cheapest to fix",
+          "A filter that's too restrictive for the system: a very high-MERV filter in a furnace that wasn't designed for it chokes airflow even when it's clean",
           "Supply vents closed or covered by furniture, rugs or curtains after a summer of rearranging",
-          "Blocked cold-air returns — these matter as much as the supply side and get overlooked more often",
+          "Blocked cold-air returns. These matter as much as the supply side and get overlooked more often",
           "A failing blower motor or a slipping belt on older units, which moves air but not enough of it",
         ],
       },
@@ -82,7 +82,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "If the burners light and then shut off a few seconds later — sometimes trying two or three times before the furnace gives up and locks out — the flame sensor is the usual suspect. It's a thin metal rod that sits in the flame and confirms to the control board that the gas is actually burning. Over a season it builds up a film of oxidation, stops reading the flame properly, and the board shuts the gas off because as far as it knows, it's dumping unburned gas into your house.",
+        text: "If the burners light and then shut off a few seconds later (sometimes trying two or three times before the furnace gives up and locks out), the flame sensor is the usual suspect. It's a thin metal rod that sits in the flame and confirms to the control board that the gas is actually burning. Over a season it builds up a film of oxidation, stops reading the flame properly, and the board shuts the gas off because as far as it knows, it's dumping unburned gas into your house.",
       },
       {
         type: "p",
@@ -94,7 +94,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "If your furnace vents through white PVC pipe out a side wall rather than up a chimney, it's a condensing unit — it pulls enough heat out of the exhaust that water condenses and has to drain away. That drain line, and the trap it runs through, can clog with sediment or algae.",
+        text: "If your furnace vents through white PVC pipe out a side wall rather than up a chimney, it's a condensing unit. It pulls enough heat out of the exhaust that water condenses and has to drain away. That drain line, and the trap it runs through, can clog with sediment or algae.",
       },
       {
         type: "p",
@@ -114,7 +114,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Sometimes the furnace is producing perfectly warm air and losing it in transit. Ducts that run through an unheated crawlspace, an attic, or an attached garage shed heat the whole way, and disconnected or leaking joints dump warm air into spaces nobody lives in. The tell is usually that some rooms are fine and the ones furthest from the furnace never quite get there — worth looking at if only part of the house is cold.",
+        text: "Sometimes the furnace is producing perfectly warm air and losing it in transit. Ducts that run through an unheated crawlspace, an attic, or an attached garage shed heat the whole way, and disconnected or leaking joints dump warm air into spaces nobody lives in. The tell is usually that some rooms are fine and the ones furthest from the furnace never quite get there: worth looking at if only part of the house is cold.",
       },
       {
         type: "h2",
@@ -126,7 +126,7 @@ const _blogPosts = [
           "Set the thermostat fan to AUTO and confirm it's on HEAT and set above the current room temperature",
           "Replace the filter if you can't remember the last time you did, and note the size while you're there",
           "Check that supply vents and cold-air returns are open and unobstructed",
-          "Confirm the furnace switch — it looks like an ordinary light switch near the unit — is on, and check the breaker",
+          "Confirm the furnace switch (it looks like an ordinary light switch near the unit) is on, and check the breaker",
           "Look for a blinking status light on the furnace and note the pattern; the legend on the access panel translates it into a fault code",
           "Check the exhaust and intake pipes outside for nests, debris or blockage",
           "Look for standing water near a high-efficiency furnace, which points at the condensate drain",
@@ -143,17 +143,17 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "You smell gas — leave the house first and call the gas utility's emergency line, not your HVAC technician",
+          "You smell gas: leave the house first and call the gas utility's emergency line, not your HVAC technician",
           "A carbon monoxide detector has gone off, even once, even briefly",
           "The burner flame is yellow or flickering rather than steady blue",
           "There's soot, rust or scorch marks around the furnace cabinet",
-          "You've reset the furnace and it has locked out again — a repeated lockout means the safety system is catching something real",
+          "You've reset the furnace and it has locked out again: a repeated lockout means the safety system is catching something real",
           "Banging, grinding or a loud boom on ignition",
         ],
       },
       {
         type: "p",
-        text: "Resetting a furnace once to clear a one-off fault is reasonable. Resetting it repeatedly to keep a system running that keeps shutting itself down is not — the lockout exists for a reason, and overriding it turns a repair into a safety problem.",
+        text: "Resetting a furnace once to clear a one-off fault is reasonable. Resetting it repeatedly to keep a system running that keeps shutting itself down is not: the lockout exists for a reason, and overriding it turns a repair into a safety problem.",
       },
       {
         type: "h2",
@@ -161,7 +161,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Most of what causes cold air at the vents is small, and most of it is cheaper to deal with in September than in January. Tom at FixAir is a residential-only HVAC technician with 25+ years of experience serving Niagara. It's Tom on the job every time — an honest diagnosis, and a straight answer on whether you need a repair, a tune-up, or nothing at all.",
+        text: "Most of what causes cold air at the vents is small, and most of it is cheaper to deal with in September than in January. Tom at FixAir is a residential-only HVAC technician with 25+ years of experience serving Niagara. It's Tom on the job every time: an honest diagnosis, and a straight answer on whether you need a repair, a tune-up, or nothing at all.",
       },
     ],
   },
@@ -182,7 +182,7 @@ const _blogPosts = [
     date: "2026-08-28",
     readTime: "5 min read",
     excerpt:
-      "Lake Erie shapes almost everything about how a Port Colborne home heats and cools — humid summers, wind straight off the water, and a housing mix that runs from century homes near the harbour to converted cottages out toward Sherkston.",
+      "Lake Erie shapes almost everything about how a Port Colborne home heats and cools: humid summers, wind straight off the water, and a housing mix that runs from century homes near the harbour to converted cottages out toward Sherkston.",
     body: [
       {
         type: "p",
@@ -198,7 +198,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Lakeside summers here aren't just hot, they're damp — and an air conditioner's job is as much removing moisture as lowering temperature. A house at 23 degrees and 65% humidity feels considerably worse than the same house at 23 degrees and 45%, which is why homeowners sometimes drop the thermostat further and further without ever feeling comfortable.",
+        text: "Lakeside summers here aren't just hot, they're damp, and an air conditioner's job is as much removing moisture as lowering temperature. A house at 23 degrees and 65% humidity feels considerably worse than the same house at 23 degrees and 45%, which is why homeowners sometimes drop the thermostat further and further without ever feeling comfortable.",
       },
       {
         type: "p",
@@ -214,7 +214,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "None of that is exotic — it just means the outdoor unit needs looking at more often than an inland one. Keeping a metre of clearance around it, rinsing the fins gently from the inside out once a season, and keeping shrubs and grass clippings off it does most of the work.",
+        text: "None of that is exotic. It just means the outdoor unit needs looking at more often than an inland one. Keeping a metre of clearance around it, rinsing the fins gently from the inside out once a season, and keeping shrubs and grass clippings off it does most of the work.",
       },
       {
         type: "h2",
@@ -226,7 +226,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "First, a high-efficiency furnace vents through a PVC pipe out a side wall, usually about a foot or two off the ground. Drifting snow blocks it, the pressure switch detects the blockage, and the furnace shuts itself down — often overnight, on the coldest night of the year. Knowing where that pipe is and clearing it after a heavy snowfall prevents a service call.",
+        text: "First, a high-efficiency furnace vents through a PVC pipe out a side wall, usually about a foot or two off the ground. Drifting snow blocks it, the pressure switch detects the blockage, and the furnace shuts itself down, often overnight, on the coldest night of the year. Knowing where that pipe is and clearing it after a heavy snowfall prevents a service call.",
       },
       {
         type: "p",
@@ -243,10 +243,10 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Older homes around Sugarloaf and the harbour — solid houses, often with ductwork that was added long after the house was built, uneven room temperatures, and rooms that were never properly served",
-          "Post-war houses on the West Side — compact layouts with original ductwork now well past its design life, and furnaces that have been repaired more often than they've been replaced",
-          "Cottages and seasonal properties out toward Sherkston — many now lived in year-round, with heating that was only ever meant for shoulder-season weekends",
-          "Newer builds and infill — generally sound systems where the gains come from correct airflow balancing, proper thermostat setup and regular maintenance rather than new equipment",
+          "Older homes around Sugarloaf and the harbour: solid houses, often with ductwork that was added long after the house was built, uneven room temperatures, and rooms that were never properly served",
+          "Post-war houses on the West Side: compact layouts with original ductwork now well past its design life, and furnaces that have been repaired more often than they've been replaced",
+          "Cottages and seasonal properties out toward Sherkston: many now lived in year-round, with heating that was only ever meant for shoulder-season weekends",
+          "Newer builds and infill: generally sound systems where the gains come from correct airflow balancing, proper thermostat setup and regular maintenance rather than new equipment",
         ],
       },
       {
@@ -255,7 +255,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "The lakeshore stretch has a lot of properties that started life as seasonal cottages and are now full-time homes. The heating usually didn't get upgraded to match — baseboard electric, a space heater or two, and a hydro bill that goes up every winter.",
+        text: "The lakeshore stretch has a lot of properties that started life as seasonal cottages and are now full-time homes. The heating usually didn't get upgraded to match: baseboard electric, a space heater or two, and a hydro bill that goes up every winter.",
       },
       {
         type: "p",
@@ -269,12 +269,12 @@ const _blogPosts = [
         type: "list",
         items: [
           "Change the filter, and check it monthly through the heating season rather than annually",
-          "Run the furnace for fifteen minutes in early fall — if it's going to fail, find out now rather than on the first cold night",
+          "Run the furnace for fifteen minutes in early fall: if it's going to fail, find out now rather than on the first cold night",
           "Clear the exhaust and intake pipes outside, and note where they are so you can find them under snow",
           "Rinse the condenser coil and clear anything growing or drifting against the outdoor unit",
           "Check that supply vents and cold-air returns are open and unblocked",
           "Set the thermostat schedule for heating rather than leaving a summer cooling program running",
-          "Confirm carbon monoxide detectors are working — every home with a gas or propane appliance needs one on each floor",
+          "Confirm carbon monoxide detectors are working: every home with a gas or propane appliance needs one on each floor",
         ],
       },
       {
@@ -283,7 +283,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "The honest answer depends on the age of the unit, the cost of the specific repair, and how the rest of the system is holding up. A fifteen-year-old furnace that needs an igniter or a flame sensor is worth fixing. The same furnace with a cracked heat exchanger is not — that's a safety issue and a replacement conversation. As a rough guide, if the repair runs more than a third of the cost of a new system and the unit is past twelve years, replacing is usually the better use of the money.",
+        text: "The honest answer depends on the age of the unit, the cost of the specific repair, and how the rest of the system is holding up. A fifteen-year-old furnace that needs an igniter or a flame sensor is worth fixing. The same furnace with a cracked heat exchanger is not. That's a safety issue and a replacement conversation. As a rough guide, if the repair runs more than a third of the cost of a new system and the unit is past twelve years, replacing is usually the better use of the money.",
       },
       {
         type: "p",
@@ -295,7 +295,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Tom at FixAir is a residential-only HVAC technician with 25+ years of experience, serving Port Colborne and the wider south Niagara area. It's Tom on the job every time — no rotating crews, no hard sell, and a straight answer on whether you need a repair, a tune-up or a new system.",
+        text: "Tom at FixAir is a residential-only HVAC technician with 25+ years of experience, serving Port Colborne and the wider south Niagara area. It's Tom on the job every time: no rotating crews, no hard sell, and a straight answer on whether you need a repair, a tune-up or a new system.",
       },
     ],
   },
@@ -316,7 +316,7 @@ const _blogPosts = [
     date: "2026-08-18",
     readTime: "6 min read",
     excerpt:
-      "St. Catharines has everything from century homes in Port Dalhousie to newer builds near Brock — and each one needs something different from its heating system. Here's what to sort out before the cold arrives.",
+      "St. Catharines has everything from century homes in Port Dalhousie to newer builds near Brock, and each one needs something different from its heating system. Here's what to sort out before the cold arrives.",
     body: [
       {
         type: "p",
@@ -337,10 +337,10 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Century homes in Port Dalhousie and the old downtown — often converted from older heating systems, with undersized or improvised ductwork, uneven room temperatures, and rooms that were never properly served in the first place",
-          "Post-war houses in Merritton and the Facer district — compact layouts, original ductwork that's now well past its design life, and furnaces that have been repaired more times than replaced",
-          "1960s–80s homes in Grantham and Glenridge — the group most likely to be running a furnace or AC that's now at or past the end of its service life, where the repair-versus-replace conversation is genuinely close",
-          "Newer builds near Brock and the south end — generally sound systems where the real gains come from proper maintenance, airflow balancing, and thermostat setup rather than new equipment",
+          "Century homes in Port Dalhousie and the old downtown, often converted from older heating systems, with undersized or improvised ductwork, uneven room temperatures, and rooms that were never properly served in the first place",
+          "Post-war houses in Merritton and the Facer district: compact layouts, original ductwork that's now well past its design life, and furnaces that have been repaired more times than replaced",
+          "1960s–80s homes in Grantham and Glenridge: the group most likely to be running a furnace or AC that's now at or past the end of its service life, where the repair-versus-replace conversation is genuinely close",
+          "Newer builds near Brock and the south end: generally sound systems where the real gains come from proper maintenance, airflow balancing, and thermostat setup rather than new equipment",
         ],
       },
       {
@@ -354,13 +354,13 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Change the filter — the cheapest thing you can do and the one most often skipped; a restricted filter makes the furnace work harder and run hotter all winter",
-          "Run the furnace for fifteen minutes now — if it's going to fail, you want to find out in August, not at 6 a.m. in January",
-          "Listen for the start-up — grinding, squealing, or repeated clicking before ignition are all early warnings worth acting on",
-          "Check the vents and cold-air returns — furniture and rugs moved over the winter block airflow and make rooms uneven",
-          "Look at the exhaust vent outside — high-efficiency furnaces vent through a PVC pipe on the side wall that needs to stay clear of nests, debris, and eventually snow",
-          "Test the thermostat schedule — if it's still running a summer cooling program, it won't do what you expect in October",
-          "Book the tune-up now — a proper inspection catches a cracked heat exchanger, a failing inducer motor, or a weak igniter while it's still a scheduled repair rather than an emergency",
+          "Change the filter: the cheapest thing you can do and the one most often skipped; a restricted filter makes the furnace work harder and run hotter all winter",
+          "Run the furnace for fifteen minutes now: if it's going to fail, you want to find out in August, not at 6 a.m. in January",
+          "Listen for the start-up: grinding, squealing, or repeated clicking before ignition are all early warnings worth acting on",
+          "Check the vents and cold-air returns: furniture and rugs moved over the winter block airflow and make rooms uneven",
+          "Look at the exhaust vent outside: high-efficiency furnaces vent through a PVC pipe on the side wall that needs to stay clear of nests, debris, and eventually snow",
+          "Test the thermostat schedule: if it's still running a summer cooling program, it won't do what you expect in October",
+          "Book the tune-up now: a proper inspection catches a cracked heat exchanger, a failing inducer motor, or a weak igniter while it's still a scheduled repair rather than an emergency",
         ],
       },
       {
@@ -381,7 +381,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "The honest answer depends on age, the cost of the specific repair, and how the rest of the system is holding up. A fifteen-year-old furnace that needs an igniter is worth fixing. The same furnace with a cracked heat exchanger is not — that's a safety issue and a replacement conversation. As a rough guide, if the repair costs more than a third of a new system and the unit is past twelve years, replacement is usually the better use of the money.",
+        text: "The honest answer depends on age, the cost of the specific repair, and how the rest of the system is holding up. A fifteen-year-old furnace that needs an igniter is worth fixing. The same furnace with a cracked heat exchanger is not. That's a safety issue and a replacement conversation. As a rough guide, if the repair costs more than a third of a new system and the unit is past twelve years, replacement is usually the better use of the money.",
       },
       {
         type: "p",
@@ -397,7 +397,7 @@ const _blogPosts = [
           "A burning or acrid smell that doesn't clear after the first ten minutes of the season",
           "A yellow or flickering burner flame instead of a steady blue one",
           "Soot or scorch marks around the furnace cabinet",
-          "The furnace short-cycling — turning on and off every few minutes without reaching temperature",
+          "The furnace short-cycling: turning on and off every few minutes without reaching temperature",
           "A carbon monoxide detector that has gone off, even once, even briefly",
         ],
       },
@@ -411,7 +411,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Tom at FixAir is a residential-only HVAC technician with 25+ years of experience, serving St. Catharines and the wider Niagara region. It's Tom on the job every time — no rotating crews, no hard sell, and a straight answer on whether you need a repair, a tune-up, or a new system. Get it looked at now, while it's still a choice rather than an emergency.",
+        text: "Tom at FixAir is a residential-only HVAC technician with 25+ years of experience, serving St. Catharines and the wider Niagara region. It's Tom on the job every time: no rotating crews, no hard sell, and a straight answer on whether you need a repair, a tune-up, or a new system. Get it looked at now, while it's still a choice rather than an emergency.",
       },
     ],
   },
@@ -430,7 +430,7 @@ const _blogPosts = [
     date: "2026-07-19",
     readTime: "5 min read",
     excerpt:
-      "Your AC is running but the house still feels warm. Before you call for repair, here are the things worth checking — and the problems that need a technician.",
+      "Your AC is running but the house still feels warm. Before you call for repair, here are the things worth checking, and the problems that need a technician.",
     body: [
       {
         type: "p",
@@ -447,11 +447,11 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Thermostat settings — make sure it's set to \"cool\" and the temperature is actually below room temperature; check the batteries too",
-          "Dirty air filter — a clogged filter chokes airflow and is the single most common cause of poor cooling; replace it and see if things improve",
-          "Tripped breaker — if the outdoor unit isn't running at all, check your electrical panel for a tripped breaker",
-          "Blocked outdoor unit — leaves, grass clippings, or debris packed against the condenser fins restrict heat release; clear at least two feet around it",
-          "Closed or blocked vents — furniture over a return vent or too many closed supply vents can starve the system of airflow",
+          "Thermostat settings: make sure it's set to \"cool\" and the temperature is actually below room temperature; check the batteries too",
+          "Dirty air filter: a clogged filter chokes airflow and is the single most common cause of poor cooling; replace it and see if things improve",
+          "Tripped breaker: if the outdoor unit isn't running at all, check your electrical panel for a tripped breaker",
+          "Blocked outdoor unit: leaves, grass clippings, or debris packed against the condenser fins restrict heat release; clear at least two feet around it",
+          "Closed or blocked vents: furniture over a return vent or too many closed supply vents can starve the system of airflow",
         ],
       },
       {
@@ -460,7 +460,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "If the filter is clean and the unit is clear but you're still getting warm air, low refrigerant is a common culprit. Refrigerant doesn't get \"used up\" — if the level is low, there's a leak somewhere in the system. You may notice ice forming on the refrigerant lines or the indoor coil, weak airflow, or a hissing sound. This is not a DIY fix; refrigerant is regulated in Canada and must be handled by a licensed technician.",
+        text: "If the filter is clean and the unit is clear but you're still getting warm air, low refrigerant is a common culprit. Refrigerant doesn't get \"used up\": if the level is low, there's a leak somewhere in the system. You may notice ice forming on the refrigerant lines or the indoor coil, weak airflow, or a hissing sound. This is not a DIY fix; refrigerant is regulated in Canada and must be handled by a licensed technician.",
       },
       {
         type: "h2",
@@ -469,10 +469,10 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Frozen evaporator coil — usually caused by restricted airflow or low refrigerant; turn the system off to let it thaw and call for service",
-          "Failing compressor — the heart of the system; if it's struggling, you'll often hear hard-starting or clicking followed by shutdown",
-          "Bad capacitor — a cheap part that commonly fails in the heat and stops the compressor or fan from starting",
-          "Blower motor issues — if the indoor fan isn't moving air properly, cooled air never reaches your rooms",
+          "Frozen evaporator coil, usually caused by restricted airflow or low refrigerant; turn the system off to let it thaw and call for service",
+          "Failing compressor: the heart of the system; if it's struggling, you'll often hear hard-starting or clicking followed by shutdown",
+          "Bad capacitor: a cheap part that commonly fails in the heat and stops the compressor or fan from starting",
+          "Blower motor issues: if the indoor fan isn't moving air properly, cooled air never reaches your rooms",
         ],
       },
       {
@@ -481,11 +481,11 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "If you've checked the filter, thermostat, breaker, and outdoor unit and you're still not getting cold air — or if you see ice, hear grinding, or smell anything burning — it's time to call. Running a struggling AC can turn a small, inexpensive repair into a compressor replacement, which is one of the most costly fixes there is.",
+        text: "If you've checked the filter, thermostat, breaker, and outdoor unit and you're still not getting cold air (or if you see ice, hear grinding, or smell anything burning), it's time to call. Running a struggling AC can turn a small, inexpensive repair into a compressor replacement, which is one of the most costly fixes there is.",
       },
       {
         type: "p",
-        text: "Tom at FixAir diagnoses cooling problems across Niagara every summer and will give you an honest answer on whether it's a quick fix or something bigger. Don't sweat through a heatwave — give him a call.",
+        text: "Tom at FixAir diagnoses cooling problems across Niagara every summer and will give you an honest answer on whether it's a quick fix or something bigger. Don't sweat through a heatwave: give him a call.",
       },
     ],
   },
@@ -505,7 +505,7 @@ const _blogPosts = [
     date: "2026-07-18",
     readTime: "5 min read",
     excerpt:
-      "From refrigerant leaks to failed capacitors, here are the air conditioner repairs Niagara Falls homeowners run into most — and what to expect when you call.",
+      "From refrigerant leaks to failed capacitors, here are the air conditioner repairs Niagara Falls homeowners run into most, and what to expect when you call.",
     body: [
       {
         type: "p",
@@ -518,12 +518,12 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Failed capacitor — a small, inexpensive component that fails in the heat and prevents the compressor or fan from starting; one of the most common and affordable repairs",
-          "Refrigerant leak — low refrigerant means warm air and poor cooling; the leak must be found and sealed before recharging, which is a licensed job",
-          "Frozen or dirty coils — restricted airflow or low refrigerant causes the coil to ice over; sometimes a cleaning solves it, sometimes it points to a deeper issue",
-          "Contactor or relay failure — the electrical switch that tells the unit to start can wear out and stop the system entirely",
-          "Blower motor or fan problems — if air isn't moving, the cooled air never reaches your rooms",
-          "Clogged condensate drain — a blocked drain can trigger a safety shutoff or cause water damage near the indoor unit",
+          "Failed capacitor: a small, inexpensive component that fails in the heat and prevents the compressor or fan from starting; one of the most common and affordable repairs",
+          "Refrigerant leak: low refrigerant means warm air and poor cooling; the leak must be found and sealed before recharging, which is a licensed job",
+          "Frozen or dirty coils: restricted airflow or low refrigerant causes the coil to ice over; sometimes a cleaning solves it, sometimes it points to a deeper issue",
+          "Contactor or relay failure: the electrical switch that tells the unit to start can wear out and stop the system entirely",
+          "Blower motor or fan problems: if air isn't moving, the cooled air never reaches your rooms",
+          "Clogged condensate drain: a blocked drain can trigger a safety shutoff or cause water damage near the indoor unit",
         ],
       },
       {
@@ -532,7 +532,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Costs vary with the part and the labour involved, so treat these as general ranges rather than quotes. Minor repairs like a capacitor or contactor are usually the most affordable. Refrigerant-related work costs more because it requires licensed handling and leak detection. Major component failures — a compressor or evaporator coil — are the most expensive, and on an older unit they often push the conversation toward replacement instead.",
+        text: "Costs vary with the part and the labour involved, so treat these as general ranges rather than quotes. Minor repairs like a capacitor or contactor are usually the most affordable. Refrigerant-related work costs more because it requires licensed handling and leak detection. Major component failures (a compressor or evaporator coil) are the most expensive, and on an older unit they often push the conversation toward replacement instead.",
       },
       {
         type: "p",
@@ -552,7 +552,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "A local, residential-focused technician knows the housing stock in Niagara Falls, shows up when he says he will, and stands behind the work. Tom at FixAir handles air conditioner repair across Niagara Falls and the surrounding area with no upselling and no pressure — just an honest diagnosis and a fair price. If your AC is acting up, give him a call.",
+        text: "A local, residential-focused technician knows the housing stock in Niagara Falls, shows up when he says he will, and stands behind the work. Tom at FixAir handles air conditioner repair across Niagara Falls and the surrounding area with no upselling and no pressure, just an honest diagnosis and a fair price. If your AC is acting up, give him a call.",
       },
     ],
   },
@@ -576,7 +576,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "Welland homeowners deal with the same hot, humid summers as the rest of Niagara — and a reliable air conditioner makes all the difference. Whether you're facing a repair or thinking about a new installation, knowing what's involved helps you make a confident decision. Here's a practical rundown.",
+        text: "Welland homeowners deal with the same hot, humid summers as the rest of Niagara, and a reliable air conditioner makes all the difference. Whether you're facing a repair or thinking about a new installation, knowing what's involved helps you make a confident decision. Here's a practical rundown.",
       },
       {
         type: "h2",
@@ -584,7 +584,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Most AC repairs come down to a handful of issues: a failed capacitor, low refrigerant from a leak, a worn contactor, a frozen coil, or a blower motor problem. Many of these are affordable fixes when caught early. The key is not to keep running a struggling unit — a small fault ignored today can cascade into an expensive compressor failure tomorrow.",
+        text: "Most AC repairs come down to a handful of issues: a failed capacitor, low refrigerant from a leak, a worn contactor, a frozen coil, or a blower motor problem. Many of these are affordable fixes when caught early. The key is not to keep running a struggling unit: a small fault ignored today can cascade into an expensive compressor failure tomorrow.",
       },
       {
         type: "h2",
@@ -600,7 +600,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "The single biggest mistake in AC installation is the wrong size. An oversized unit cools the air fast but shuts off before it removes humidity, leaving your Welland home feeling cool but clammy. An undersized unit runs non-stop and still can't keep up on the hottest days. A proper load calculation — based on your home's square footage, insulation, windows, and layout — is the only way to get it right.",
+        text: "The single biggest mistake in AC installation is the wrong size. An oversized unit cools the air fast but shuts off before it removes humidity, leaving your Welland home feeling cool but clammy. An undersized unit runs non-stop and still can't keep up on the hottest days. A proper load calculation (based on your home's square footage, insulation, windows, and layout) is the only way to get it right.",
       },
       {
         type: "h2",
@@ -626,7 +626,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Tom at FixAir handles air conditioner repair and installation throughout Welland and Niagara. He'll give you an honest assessment of whether a repair or a new unit makes more sense — and a straight quote either way. Give him a call before the next heatwave hits.",
+        text: "Tom at FixAir handles air conditioner repair and installation throughout Welland and Niagara. He'll give you an honest assessment of whether a repair or a new unit makes more sense, and a straight quote either way. Give him a call before the next heatwave hits.",
       },
     ],
   },
@@ -650,7 +650,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "Wainfleet's rural setting means many homes sit a little further from the nearest service call, and losing heat in the middle of a cold snap isn't something you want to gamble on. Staying ahead of furnace problems — and knowing what to check when something goes wrong — matters even more out here. Here's a practical guide.",
+        text: "Wainfleet's rural setting means many homes sit a little further from the nearest service call, and losing heat in the middle of a cold snap isn't something you want to gamble on. Staying ahead of furnace problems (and knowing what to check when something goes wrong) matters even more out here. Here's a practical guide.",
       },
       {
         type: "h2",
@@ -659,11 +659,11 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Dirty filters — rural properties with more dust, gravel drives, or pets tend to clog filters faster, choking airflow and stressing the furnace",
-          "Ignition or flame sensor issues — a dirty flame sensor is one of the most common reasons a furnace lights and then shuts off repeatedly",
-          "Thermostat problems — dead batteries or wiring faults are a simple but frequent cause of no heat",
-          "Blower motor wear — the motor that pushes warm air through your home can wear out over years of heavy winter use",
-          "Cracked heat exchanger — a serious safety issue on older units that can allow carbon monoxide into the home",
+          "Dirty filters: rural properties with more dust, gravel drives, or pets tend to clog filters faster, choking airflow and stressing the furnace",
+          "Ignition or flame sensor issues: a dirty flame sensor is one of the most common reasons a furnace lights and then shuts off repeatedly",
+          "Thermostat problems: dead batteries or wiring faults are a simple but frequent cause of no heat",
+          "Blower motor wear: the motor that pushes warm air through your home can wear out over years of heavy winter use",
+          "Cracked heat exchanger: a serious safety issue on older units that can allow carbon monoxide into the home",
         ],
       },
       {
@@ -672,7 +672,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "If your furnace won't heat, start with the basics: confirm the thermostat is set to \"heat\" and above room temperature, check that the furnace switch and breaker are on, and inspect the filter — a badly clogged filter can shut a furnace down on its own. Also make sure nothing is blocking the return and supply vents. These simple checks resolve a good share of no-heat calls.",
+        text: "If your furnace won't heat, start with the basics: confirm the thermostat is set to \"heat\" and above room temperature, check that the furnace switch and breaker are on, and inspect the filter: a badly clogged filter can shut a furnace down on its own. Also make sure nothing is blocking the return and supply vents. These simple checks resolve a good share of no-heat calls.",
       },
       {
         type: "h2",
@@ -680,7 +680,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "A yellow or flickering burner flame (it should be steady blue), banging or rattling on startup, a persistent burning smell, or short-cycling all warrant a professional look. And every rural home on a gas or propane furnace should have working carbon monoxide detectors — this is non-negotiable.",
+        text: "A yellow or flickering burner flame (it should be steady blue), banging or rattling on startup, a persistent burning smell, or short-cycling all warrant a professional look. And every rural home on a gas or propane furnace should have working carbon monoxide detectors. This is non-negotiable.",
       },
       {
         type: "h2",
@@ -688,7 +688,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "The best furnace repair is the one you avoid. An annual fall tune-up catches worn parts, cleans the flame sensor and burners, and confirms the system is running safely before winter — especially valuable for rural Wainfleet homes where a mid-winter breakdown is a bigger inconvenience.",
+        text: "The best furnace repair is the one you avoid. An annual fall tune-up catches worn parts, cleans the flame sensor and burners, and confirms the system is running safely before winter, especially valuable for rural Wainfleet homes where a mid-winter breakdown is a bigger inconvenience.",
       },
       {
         type: "p",
@@ -717,7 +717,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "Haldimand County sits right on Niagara's doorstep, and its homeowners face the same seasonal extremes — humid summers that demand a working air conditioner and cold winters that make a reliable furnace essential. Whether you're in Dunnville, Caledonia, Cayuga, or the surrounding rural areas, here's what to know about keeping your home comfortable year-round.",
+        text: "Haldimand County sits right on Niagara's doorstep, and its homeowners face the same seasonal extremes: humid summers that demand a working air conditioner and cold winters that make a reliable furnace essential. Whether you're in Dunnville, Caledonia, Cayuga, or the surrounding rural areas, here's what to know about keeping your home comfortable year-round.",
       },
       {
         type: "h2",
@@ -725,7 +725,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "The most common AC issues in Haldimand County homes mirror the rest of the region: failed capacitors, refrigerant leaks, frozen coils, and worn blower motors. Catching these early keeps repair costs down and protects the compressor — the most expensive component to replace. If your AC is over 12 years old and needs a major repair, it may be time to weigh a new installation instead.",
+        text: "The most common AC issues in Haldimand County homes mirror the rest of the region: failed capacitors, refrigerant leaks, frozen coils, and worn blower motors. Catching these early keeps repair costs down and protects the compressor: the most expensive component to replace. If your AC is over 12 years old and needs a major repair, it may be time to weigh a new installation instead.",
       },
       {
         type: "h2",
@@ -745,7 +745,7 @@ const _blogPosts = [
           "Catches worn parts before they fail during a heatwave or cold snap",
           "Keeps the system running efficiently, which lowers energy bills",
           "Extends the life of expensive equipment",
-          "Confirms your system is operating safely — especially important for gas and propane heating",
+          "Confirms your system is operating safely, especially important for gas and propane heating",
         ],
       },
       {
@@ -754,7 +754,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Tom at FixAir is a residential HVAC specialist serving Niagara and the neighbouring Haldimand County communities. He offers honest diagnosis, fair pricing, and no pressure — just quality heating and cooling work. If your home needs furnace or AC service, give him a call.",
+        text: "Tom at FixAir is a residential HVAC specialist serving Niagara and the neighbouring Haldimand County communities. He offers honest diagnosis, fair pricing, and no pressure, just quality heating and cooling work. If your home needs furnace or AC service, give him a call.",
       },
     ],
   },
@@ -778,7 +778,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "\"How much is this going to cost me?\" is the first question on every homeowner's mind when the furnace or air conditioner acts up. It's a fair question — and one that deserves a straight answer. While every repair is different, understanding what drives the price helps you recognize a fair quote from an inflated one.",
+        text: "\"How much is this going to cost me?\" is the first question on every homeowner's mind when the furnace or air conditioner acts up. It's a fair question, and one that deserves a straight answer. While every repair is different, understanding what drives the price helps you recognize a fair quote from an inflated one.",
       },
       {
         type: "h2",
@@ -787,10 +787,10 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "The service or diagnostic call — the cost of a qualified technician coming out and correctly identifying the problem",
-          "Parts — a small capacitor or flame sensor is inexpensive; a compressor, heat exchanger, or control board is not",
-          "Labour — some repairs take 30 minutes, others take several hours of skilled work",
-          "Refrigerant — AC work involving refrigerant costs more because it's regulated and requires a licensed technician",
+          "The service or diagnostic call: the cost of a qualified technician coming out and correctly identifying the problem",
+          "Parts: a small capacitor or flame sensor is inexpensive; a compressor, heat exchanger, or control board is not",
+          "Labour: some repairs take 30 minutes, others take several hours of skilled work",
+          "Refrigerant: AC work involving refrigerant costs more because it's regulated and requires a licensed technician",
         ],
       },
       {
@@ -799,7 +799,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Minor repairs — a capacitor, contactor, flame sensor, thermostat, or clogged drain — are typically the most affordable and often solve the problem completely. Major repairs — a compressor, heat exchanger, or evaporator coil — cost significantly more, and on an aging system they often signal that replacement is the better value. A trustworthy technician will tell you plainly which situation you're in.",
+        text: "Minor repairs (a capacitor, contactor, flame sensor, thermostat, or clogged drain) are typically the most affordable and often solve the problem completely. Major repairs (a compressor, heat exchanger, or evaporator coil) cost significantly more, and on an aging system they often signal that replacement is the better value. A trustworthy technician will tell you plainly which situation you're in.",
       },
       {
         type: "h2",
@@ -808,10 +808,10 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Work with a technician who diagnoses before quoting — not one who guesses and swaps parts",
+          "Work with a technician who diagnoses before quoting, not one who guesses and swaps parts",
           "Ask whether the repair is worth it given the age of the system, and get an honest repair-vs-replace opinion",
           "Be wary of high-pressure upsells for services you didn't ask about",
-          "Keep up with annual maintenance — the cheapest repair is the breakdown you prevent",
+          "Keep up with annual maintenance: the cheapest repair is the breakdown you prevent",
         ],
       },
       {
@@ -824,7 +824,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Tom at FixAir gives honest, up-front assessments on heating and air conditioning repairs across Niagara — no surprises and no pressure. If something's not working right, call him for a fair diagnosis and a straight quote.",
+        text: "Tom at FixAir gives honest, up-front assessments on heating and air conditioning repairs across Niagara: no surprises and no pressure. If something's not working right, call him for a fair diagnosis and a straight quote.",
       },
     ],
   },
@@ -847,7 +847,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "A furnace that won't turn on is stressful, especially on a cold Niagara morning. The good news is that a fair number of no-heat calls come down to something simple you can check yourself in a few minutes. Work through this list before you pick up the phone — you might save yourself a service call.",
+        text: "A furnace that won't turn on is stressful, especially on a cold Niagara morning. The good news is that a fair number of no-heat calls come down to something simple you can check yourself in a few minutes. Work through this list before you pick up the phone. You might save yourself a service call.",
       },
       {
         type: "h2",
@@ -855,7 +855,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Make sure it's set to \"heat\" and the target temperature is a few degrees above the current room temperature. If it's a battery-powered thermostat, replace the batteries — dead batteries are a surprisingly common cause of a dead furnace. If the screen is blank, that's a strong clue.",
+        text: "Make sure it's set to \"heat\" and the target temperature is a few degrees above the current room temperature. If it's a battery-powered thermostat, replace the batteries: dead batteries are a surprisingly common cause of a dead furnace. If the screen is blank, that's a strong clue.",
       },
       {
         type: "h2",
@@ -863,7 +863,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Furnaces have an on/off switch nearby that looks like a regular light switch — sometimes it gets flipped off by accident. Confirm it's on. Then check your electrical panel for a tripped breaker and reset it if needed. If it trips again immediately, stop and call a technician.",
+        text: "Furnaces have an on/off switch nearby that looks like a regular light switch, and sometimes it gets flipped off by accident. Confirm it's on. Then check your electrical panel for a tripped breaker and reset it if needed. If it trips again immediately, stop and call a technician.",
       },
       {
         type: "h2",
@@ -879,7 +879,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Most furnaces have a safety switch that prevents operation if the front panel isn't fully seated — make sure it's closed properly. On high-efficiency furnaces, a full or clogged condensate drain can also trigger a shutdown.",
+        text: "Most furnaces have a safety switch that prevents operation if the front panel isn't fully seated: make sure it's closed properly. On high-efficiency furnaces, a full or clogged condensate drain can also trigger a shutdown.",
       },
       {
         type: "h2",
@@ -889,7 +889,7 @@ const _blogPosts = [
         type: "list",
         items: [
           "The breaker trips repeatedly when you reset it",
-          "You smell gas — leave the home and call your gas utility immediately",
+          "You smell gas: leave the home and call your gas utility immediately",
           "The furnace lights briefly then shuts off (often a dirty flame sensor or ignition fault)",
           "You hear grinding, banging, or loud mechanical noises",
           "You've worked through the checklist and still have no heat",
@@ -917,7 +917,7 @@ const _blogPosts = [
     date: "2026-07-11",
     readTime: "4 min read",
     excerpt:
-      "Maintenance feels like an easy thing to skip — until you're paying for an emergency repair. Here's why an annual tune-up is one of the best-value services in your home.",
+      "Maintenance feels like an easy thing to skip, until you're paying for an emergency repair. Here's why an annual tune-up is one of the best-value services in your home.",
     body: [
       {
         type: "p",
@@ -938,11 +938,11 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Prevents breakdowns — worn parts get caught and replaced before they fail at the worst possible time",
-          "Lowers energy bills — a clean, properly tuned system uses less fuel and electricity to do the same job",
-          "Extends equipment life — regular care can add years to a furnace or AC, delaying a costly replacement",
-          "Protects your warranty — many manufacturers require documented annual maintenance to keep the warranty valid",
-          "Keeps your home safe — a technician checks for cracked heat exchangers and combustion issues that can leak carbon monoxide",
+          "Prevents breakdowns: worn parts get caught and replaced before they fail at the worst possible time",
+          "Lowers energy bills: a clean, properly tuned system uses less fuel and electricity to do the same job",
+          "Extends equipment life: regular care can add years to a furnace or AC, delaying a costly replacement",
+          "Protects your warranty: many manufacturers require documented annual maintenance to keep the warranty valid",
+          "Keeps your home safe: a technician checks for cracked heat exchangers and combustion issues that can leak carbon monoxide",
         ],
       },
       {
@@ -963,7 +963,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Tom at FixAir provides thorough, honest maintenance on furnaces and air conditioners across Niagara. Book a tune-up before the season turns and keep your system running its best — call Tom to get on the schedule.",
+        text: "Tom at FixAir provides thorough, honest maintenance on furnaces and air conditioners across Niagara. Book a tune-up before the season turns and keep your system running its best: call Tom to get on the schedule.",
       },
     ],
   },
@@ -986,7 +986,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "Smart thermostats have gone from a novelty to a common home upgrade, and homeowners often ask whether they're actually worth it. The short answer: for most Niagara homes, yes — but it helps to understand what they do well and where the savings really come from.",
+        text: "Smart thermostats have gone from a novelty to a common home upgrade, and homeowners often ask whether they're actually worth it. The short answer: for most Niagara homes, yes, but it helps to understand what they do well and where the savings really come from.",
       },
       {
         type: "h2",
@@ -1002,7 +1002,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "The savings aren't magic — they come from not heating or cooling an empty house. By automatically setting the temperature back when no one's home and optimizing run times, a smart thermostat trims waste you'd otherwise never notice. Over a full Niagara year of cold winters and hot summers, that adds up on both your gas and hydro bills.",
+        text: "The savings aren't magic. They come from not heating or cooling an empty house. By automatically setting the temperature back when no one's home and optimizing run times, a smart thermostat trims waste you'd otherwise never notice. Over a full Niagara year of cold winters and hot summers, that adds up on both your gas and hydro bills.",
       },
       {
         type: "h2",
@@ -1011,11 +1011,11 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Automatic scheduling — no more remembering to turn the temperature down before bed or before you leave",
-          "Remote control — adjust your home's temperature from anywhere, handy for cottages or coming home early",
-          "Energy reports — see exactly how much heating and cooling you're using and when",
-          "Zoning compatibility — some models work with multi-zone systems for room-by-room control",
-          "Maintenance reminders — many will remind you to change your filter on schedule",
+          "Automatic scheduling: no more remembering to turn the temperature down before bed or before you leave",
+          "Remote control: adjust your home's temperature from anywhere, handy for cottages or coming home early",
+          "Energy reports: see exactly how much heating and cooling you're using and when",
+          "Zoning compatibility: some models work with multi-zone systems for room-by-room control",
+          "Maintenance reminders: many will remind you to change your filter on schedule",
         ],
       },
       {
@@ -1024,7 +1024,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Not every system is a perfect match out of the box. Some older or specialized setups — certain boilers, heat pumps, or systems without a common (C) wire — need a compatibility check or a minor wiring adjustment before installation. It's worth having a technician confirm the right model for your equipment rather than guessing.",
+        text: "Not every system is a perfect match out of the box. Some older or specialized setups need a compatibility check or a minor wiring adjustment before installation: certain boilers, heat pumps, and systems without a common (C) wire. It's worth having a technician confirm the right model for your equipment rather than guessing.",
       },
       {
         type: "p",
@@ -1051,7 +1051,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "Heat pumps have become one of the most talked-about upgrades in home heating and cooling — and for good reason. They can heat and cool a home from a single system, run remarkably efficiently, and are often supported by rebates that soften the upfront cost. Here's a plain-language look at what Niagara homeowners should know.",
+        text: "Heat pumps have become one of the most talked-about upgrades in home heating and cooling, and for good reason. They can heat and cool a home from a single system, run remarkably efficiently, and are often supported by rebates that soften the upfront cost. Here's a plain-language look at what Niagara homeowners should know.",
       },
       {
         type: "h2",
@@ -1059,7 +1059,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "A heat pump doesn't burn fuel to create heat — it moves heat from one place to another. In winter, it pulls heat energy from the outdoor air (yes, even cold air contains heat) and moves it inside. In summer, it runs in reverse, pulling heat out of your home to cool it. Because it's moving heat rather than generating it, a heat pump can deliver several times more energy than the electricity it consumes.",
+        text: "A heat pump doesn't burn fuel to create heat. It moves heat from one place to another. In winter, it pulls heat energy from the outdoor air (yes, even cold air contains heat) and moves it inside. In summer, it runs in reverse, pulling heat out of your home to cool it. Because it's moving heat rather than generating it, a heat pump can deliver several times more energy than the electricity it consumes.",
       },
       {
         type: "h2",
@@ -1067,7 +1067,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Modern cold-climate heat pumps work efficiently even when outdoor temperatures drop well below freezing, making them a genuine option for Niagara winters. One system replaces both your air conditioner and much of your heating, and the efficiency gains can meaningfully lower your energy bills — especially for homes moving away from electric baseboard or older, inefficient systems.",
+        text: "Modern cold-climate heat pumps work efficiently even when outdoor temperatures drop well below freezing, making them a genuine option for Niagara winters. One system replaces both your air conditioner and much of your heating, and the efficiency gains can meaningfully lower your energy bills, especially for homes moving away from electric baseboard or older, inefficient systems.",
       },
       {
         type: "h2",
@@ -1076,9 +1076,9 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Ductless mini-split heat pumps — ideal for homes without ductwork, additions, or room-by-room comfort control",
-          "Ducted (central) heat pumps — work with existing ductwork to heat and cool the whole home",
-          "Hybrid setups — a heat pump paired with a backup furnace, switching to gas heat only on the coldest days",
+          "Ductless mini-split heat pumps: ideal for homes without ductwork, additions, or room-by-room comfort control",
+          "Ducted (central) heat pumps: work with existing ductwork to heat and cool the whole home",
+          "Hybrid setups: a heat pump paired with a backup furnace, switching to gas heat only on the coldest days",
         ],
       },
       {
@@ -1087,7 +1087,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Rebate and incentive programs for high-efficiency heat pumps come and go, and the details — eligibility, amounts, and required paperwork — change over time. Programs have historically been offered at the provincial and federal level, and sometimes through local utilities. Because the specifics shift, it's worth confirming what's currently available before you buy, and keeping any required pre-installation assessments or documentation in order so you don't miss out.",
+        text: "Rebate and incentive programs for high-efficiency heat pumps come and go, and the details (eligibility, amounts, and required paperwork) change over time. Programs have historically been offered at the provincial and federal level, and sometimes through local utilities. Because the specifics shift, it's worth confirming what's currently available before you buy, and keeping any required pre-installation assessments or documentation in order so you don't miss out.",
       },
       {
         type: "p",
@@ -1099,7 +1099,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "The right answer depends on your home's insulation, existing system, and how you use each space. Tom at FixAir designs and installs ductless and heat pump systems across Niagara and will give you an honest recommendation — including whether a heat pump genuinely fits your home or whether another option makes more sense. Call him to talk it through.",
+        text: "The right answer depends on your home's insulation, existing system, and how you use each space. Tom at FixAir designs and installs ductless and heat pump systems across Niagara and will give you an honest recommendation, including whether a heat pump genuinely fits your home or whether another option makes more sense. Call him to talk it through.",
       },
     ],
   },
@@ -1122,7 +1122,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "Your furnace works hard every Niagara winter, and like any appliance, it won't run forever. The good news is that a furnace rarely fails without warning. Knowing what to look for gives you time to plan a replacement properly — rather than scrambling during a no-heat emergency in January.",
+        text: "Your furnace works hard every Niagara winter, and like any appliance, it won't run forever. The good news is that a furnace rarely fails without warning. Knowing what to look for gives you time to plan a replacement properly, rather than scrambling during a no-heat emergency in January.",
       },
       {
         type: "h2",
@@ -1130,7 +1130,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Most gas furnaces have a lifespan of 15 to 20 years with regular maintenance. If your unit is in that range and running into trouble, replacement is almost always a better investment than another round of repairs. A newer high-efficiency furnace will also cut your heating bills — often significantly.",
+        text: "Most gas furnaces have a lifespan of 15 to 20 years with regular maintenance. If your unit is in that range and running into trouble, replacement is almost always a better investment than another round of repairs. A newer high-efficiency furnace will also cut your heating bills, often significantly.",
       },
       {
         type: "h2",
@@ -1143,13 +1143,13 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Frequent repairs — if you've had the furnace fixed two or more times in recent years, the cost is adding up fast",
-          "Rising heating bills — a furnace losing efficiency burns more fuel to produce the same heat",
-          "Uneven heating — some rooms are too hot while others stay cold, even after adjusting the thermostat",
-          "Strange noises — banging, rattling, or popping sounds during operation are a red flag",
-          "Yellow or orange burner flame — a properly burning gas furnace has a blue flame; other colours can indicate a carbon monoxide issue",
-          "Excess dust or dry air — an aging furnace may struggle to filter and humidify the air effectively",
-          "Short-cycling — the furnace turns on and off more frequently than normal without reaching the set temperature",
+          "Frequent repairs: if you've had the furnace fixed two or more times in recent years, the cost is adding up fast",
+          "Rising heating bills: a furnace losing efficiency burns more fuel to produce the same heat",
+          "Uneven heating: some rooms are too hot while others stay cold, even after adjusting the thermostat",
+          "Strange noises: banging, rattling, or popping sounds during operation are a red flag",
+          "Yellow or orange burner flame: a properly burning gas furnace has a blue flame; other colours can indicate a carbon monoxide issue",
+          "Excess dust or dry air: an aging furnace may struggle to filter and humidify the air effectively",
+          "Short-cycling: the furnace turns on and off more frequently than normal without reaching the set temperature",
         ],
       },
       {
@@ -1162,7 +1162,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "There is also the safety angle. Heat exchangers in older furnaces can crack, allowing combustion gases — including carbon monoxide — to enter your home. If a technician identifies a cracked heat exchanger, replacement is non-negotiable.",
+        text: "There is also the safety angle. Heat exchangers in older furnaces can crack, allowing combustion gases (including carbon monoxide) to enter your home. If a technician identifies a cracked heat exchanger, replacement is non-negotiable.",
       },
       {
         type: "h2",
@@ -1170,7 +1170,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Today's high-efficiency gas furnaces have AFUE (Annual Fuel Utilization Efficiency) ratings of 95% or higher, meaning 95 cents of every dollar spent on gas goes to actual heat. Older units often sit at 60–70%. The right furnace for your home depends on its size, existing ductwork, and how well it's insulated — a licensed technician should always do a proper load calculation before recommending a unit.",
+        text: "Today's high-efficiency gas furnaces have AFUE (Annual Fuel Utilization Efficiency) ratings of 95% or higher, meaning 95 cents of every dollar spent on gas goes to actual heat. Older units often sit at 60–70%. The right furnace for your home depends on its size, existing ductwork, and how well it's insulated: a licensed technician should always do a proper load calculation before recommending a unit.",
       },
       {
         type: "h2",
@@ -1182,7 +1182,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "If your furnace is showing any of the signs above, it's worth getting an honest assessment before winter sets in. Call Tom at FixAir — he'll give you a straight answer on whether a repair or replacement makes more sense for your home.",
+        text: "If your furnace is showing any of the signs above, it's worth getting an honest assessment before winter sets in. Call Tom at FixAir. He'll give you a straight answer on whether a repair or replacement makes more sense for your home.",
       },
     ],
   },
@@ -1205,7 +1205,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "Niagara summers have gotten hotter, and a reliable central air conditioner is no longer a luxury — it's a comfort essential. If your AC isn't keeping up, the question becomes whether to repair what you have or invest in something new. Here's how to make that call.",
+        text: "Niagara summers have gotten hotter, and a reliable central air conditioner is no longer a luxury. It's a comfort essential. If your AC isn't keeping up, the question becomes whether to repair what you have or invest in something new. Here's how to make that call.",
       },
       {
         type: "h2",
@@ -1222,13 +1222,13 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Warm air from the vents — if the system is running but not cooling, you may have a refrigerant leak, compressor issue, or failing coil",
-          "Weak airflow — reduced airflow often points to a failing blower motor or blocked ductwork",
-          "Frequent cycles — the unit turns on and off repeatedly without reaching the set temperature",
-          "High humidity indoors — a healthy AC controls humidity as well as temperature; if your home feels sticky, the system may be struggling",
-          "Water leaks around the unit — some condensation is normal, but active leaking or pooling is not",
-          "Unusual noises — grinding, squealing, or banging sounds often indicate mechanical failure",
-          "Rising electricity bills — a system working too hard to cool your home will show up on your hydro bill",
+          "Warm air from the vents: if the system is running but not cooling, you may have a refrigerant leak, compressor issue, or failing coil",
+          "Weak airflow: reduced airflow often points to a failing blower motor or blocked ductwork",
+          "Frequent cycles: the unit turns on and off repeatedly without reaching the set temperature",
+          "High humidity indoors: a healthy AC controls humidity as well as temperature; if your home feels sticky, the system may be struggling",
+          "Water leaks around the unit: some condensation is normal, but active leaking or pooling is not",
+          "Unusual noises: grinding, squealing, or banging sounds often indicate mechanical failure",
+          "Rising electricity bills: a system working too hard to cool your home will show up on your hydro bill",
         ],
       },
       {
@@ -1245,7 +1245,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "One of the most common mistakes in AC replacement is installing a unit that is too large or too small for the home. An oversized unit cools too quickly, then shuts off before properly removing humidity — leaving the air feeling clammy. An undersized unit runs constantly and still can't keep up on the hottest days.",
+        text: "One of the most common mistakes in AC replacement is installing a unit that is too large or too small for the home. An oversized unit cools too quickly, then shuts off before properly removing humidity, leaving the air feeling clammy. An undersized unit runs constantly and still can't keep up on the hottest days.",
       },
       {
         type: "p",
@@ -1261,7 +1261,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "If your AC is giving you trouble this summer — or you want to get ahead of a potential breakdown — give Tom at FixAir a call. He'll assess your system honestly and help you decide whether a repair or a new installation makes the most sense.",
+        text: "If your AC is giving you trouble this summer (or you want to get ahead of a potential breakdown), give Tom at FixAir a call. He'll assess your system honestly and help you decide whether a repair or a new installation makes the most sense.",
       },
     ],
   },
@@ -1292,11 +1292,11 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "A ductless mini-split has two main components: an outdoor unit (the compressor/condenser) and one or more indoor units (the air handlers) mounted on walls or ceilings. A small conduit — containing refrigerant lines, power cable, and a condensate drain — connects the two through a small hole in the wall.",
+        text: "A ductless mini-split has two main components: an outdoor unit (the compressor/condenser) and one or more indoor units (the air handlers) mounted on walls or ceilings. A small conduit (containing refrigerant lines, power cable, and a condensate drain) connects the two through a small hole in the wall.",
       },
       {
         type: "p",
-        text: "In cooling mode, the indoor unit absorbs heat from the room air and transfers it outside. In heating mode, the process reverses: the system extracts heat energy from the outside air — even when it's cold — and moves it inside. Modern cold-climate heat pumps can work efficiently even when outdoor temperatures drop well below freezing.",
+        text: "In cooling mode, the indoor unit absorbs heat from the room air and transfers it outside. In heating mode, the process reverses: the system extracts heat energy from the outside air (even when it's cold) and moves it inside. Modern cold-climate heat pumps can work efficiently even when outdoor temperatures drop well below freezing.",
       },
       {
         type: "h2",
@@ -1305,12 +1305,12 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Older homes without existing ductwork — adding central air ducts to an older house is expensive and disruptive; a mini-split avoids all of that",
-          "Additions and new rooms — extending ductwork to a new addition is often impractical; a mini-split solves this cleanly",
-          "Garages, workshops, and sunrooms — spaces that need independent comfort control without tying into the main system",
-          "Finished basements — a common application in Niagara where basements are used as living space",
-          "Supplemental heating or cooling — add comfort to rooms that are always too hot or too cold no matter what the thermostat says",
-          "Homes transitioning away from electric baseboard heat — mini-splits are dramatically more efficient than electric baseboards",
+          "Older homes without existing ductwork: adding central air ducts to an older house is expensive and disruptive; a mini-split avoids all of that",
+          "Additions and new rooms: extending ductwork to a new addition is often impractical; a mini-split solves this cleanly",
+          "Garages, workshops, and sunrooms: spaces that need independent comfort control without tying into the main system",
+          "Finished basements: a common application in Niagara where basements are used as living space",
+          "Supplemental heating or cooling: add comfort to rooms that are always too hot or too cold no matter what the thermostat says",
+          "Homes transitioning away from electric baseboard heat: mini-splits are dramatically more efficient than electric baseboards",
         ],
       },
       {
@@ -1319,7 +1319,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "A single-zone system pairs one outdoor unit with one indoor unit — ideal for a specific room, addition, or space. A multi-zone system connects multiple indoor units (sometimes up to five or more) to a single outdoor unit, providing independent temperature control for different areas of the home. This keeps the outside of your house tidy with fewer outdoor units.",
+        text: "A single-zone system pairs one outdoor unit with one indoor unit: ideal for a specific room, addition, or space. A multi-zone system connects multiple indoor units (sometimes up to five or more) to a single outdoor unit, providing independent temperature control for different areas of the home. This keeps the outside of your house tidy with fewer outdoor units.",
       },
       {
         type: "h2",
@@ -1327,7 +1327,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Yes — ductless mini-splits are among the most energy-efficient heating and cooling options available. Because they don't rely on ducts, they avoid the 20–30% energy loss that conventional ducted systems typically experience through leaks and heat transfer in unconditioned spaces like attics or crawlspaces.",
+        text: "Yes: ductless mini-splits are among the most energy-efficient heating and cooling options available. Because they don't rely on ducts, they avoid the 20–30% energy loss that conventional ducted systems typically experience through leaks and heat transfer in unconditioned spaces like attics or crawlspaces.",
       },
       {
         type: "p",
@@ -1366,7 +1366,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "You probably don't think much about your water heater until you step into a cold shower. But like all appliances, it has a limited lifespan — and when it goes, it usually happens at the worst possible time. A little awareness can help you plan a replacement before you're dealing with an emergency.",
+        text: "You probably don't think much about your water heater until you step into a cold shower. But like all appliances, it has a limited lifespan, and when it goes, it usually happens at the worst possible time. A little awareness can help you plan a replacement before you're dealing with an emergency.",
       },
       {
         type: "h2",
@@ -1383,12 +1383,12 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Age — if you don't know how old yours is, check the serial number on the label; the manufacturer's date is usually encoded in the first few characters",
-          "Rusty or discoloured water — rust-coloured hot water often means the tank itself is corroding from the inside",
-          "Strange noises — popping, rumbling, or banging sounds are caused by sediment build-up hardening at the bottom of the tank",
-          "Inconsistent hot water — taking longer to heat up, running out faster, or never getting as hot as it used to",
-          "Water pooling around the unit — any visible leaking around the base or connections warrants immediate attention",
-          "Rising energy bills — a struggling heater works harder and longer to maintain water temperature",
+          "Age: if you don't know how old yours is, check the serial number on the label; the manufacturer's date is usually encoded in the first few characters",
+          "Rusty or discoloured water: rust-coloured hot water often means the tank itself is corroding from the inside",
+          "Strange noises: popping, rumbling, or banging sounds are caused by sediment build-up hardening at the bottom of the tank",
+          "Inconsistent hot water: taking longer to heat up, running out faster, or never getting as hot as it used to",
+          "Water pooling around the unit: any visible leaking around the base or connections warrants immediate attention",
+          "Rising energy bills: a struggling heater works harder and longer to maintain water temperature",
         ],
       },
       {
@@ -1397,7 +1397,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Most homeowners are familiar with the standard natural-draft water heater, which vents combustion gases up through a flue pipe. A power-vent water heater uses a fan to push exhaust gases out horizontally through PVC pipe, which allows it to be installed in locations where a vertical flue isn't available — like an interior utility room or basement with no chimney access.",
+        text: "Most homeowners are familiar with the standard natural-draft water heater, which vents combustion gases up through a flue pipe. A power-vent water heater uses a fan to push exhaust gases out horizontally through PVC pipe, which allows it to be installed in locations where a vertical flue isn't available, like an interior utility room or basement with no chimney access.",
       },
       {
         type: "p",
@@ -1445,7 +1445,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "Hydronic heating — heating your home using hot water circulated through pipes — has been around for over a century. Homeowners who have it tend to love it, and for good reason. If you live in an older Niagara home or are considering different heating systems, here's what you need to know.",
+        text: "Hydronic heating (heating your home using hot water circulated through pipes) has been around for over a century. Homeowners who have it tend to love it, and for good reason. If you live in an older Niagara home or are considering different heating systems, here's what you need to know.",
       },
       {
         type: "h2",
@@ -1466,11 +1466,11 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Even, comfortable heat — radiant heat warms objects and people directly, not just the air; rooms feel warmer at lower thermostat settings",
-          "No dust circulation — because there are no ducts or forced air, boiler systems don't circulate dust, allergens, or pet dander through the home",
-          "Quiet operation — a well-maintained boiler system runs nearly silently compared to a furnace and blower",
-          "Zone control — different areas of the home can be kept at different temperatures using separate valves or thermostats",
-          "Long equipment lifespan — boilers often last 20 to 30 years with regular maintenance, longer than most furnaces",
+          "Even, comfortable heat: radiant heat warms objects and people directly, not just the air; rooms feel warmer at lower thermostat settings",
+          "No dust circulation, because there are no ducts or forced air, boiler systems don't circulate dust, allergens, or pet dander through the home",
+          "Quiet operation: a well-maintained boiler system runs nearly silently compared to a furnace and blower",
+          "Zone control: different areas of the home can be kept at different temperatures using separate valves or thermostats",
+          "Long equipment lifespan: boilers often last 20 to 30 years with regular maintenance, longer than most furnaces",
         ],
       },
       {
@@ -1484,11 +1484,11 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "Uneven heat — some radiators or zones warm up while others stay cold",
-          "Strange noises — banging (called kettling) is common in boilers with scale build-up; gurgling suggests air in the system",
-          "Pressure loss — if the pressure gauge regularly drops, there may be a leak somewhere in the system",
-          "Higher gas bills without a change in usage — a declining efficiency boiler works harder for the same output",
-          "Age — boilers over 20 years old that need repeated repairs are usually candidates for replacement",
+          "Uneven heat: some radiators or zones warm up while others stay cold",
+          "Strange noises: banging (called kettling) is common in boilers with scale build-up; gurgling suggests air in the system",
+          "Pressure loss: if the pressure gauge regularly drops, there may be a leak somewhere in the system",
+          "Higher gas bills without a change in usage: a declining efficiency boiler works harder for the same output",
+          "Age: boilers over 20 years old that need repeated repairs are usually candidates for replacement",
         ],
       },
       {
@@ -1497,7 +1497,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Boilers are robust systems and many issues — air in the lines, a failed pump, or a faulty thermostat — can be repaired relatively inexpensively. But when a boiler is consistently losing pressure, the heat exchanger is showing signs of cracking, or efficiency has dropped substantially, replacement makes more sense. An experienced technician will give you an honest assessment of which direction to go.",
+        text: "Boilers are robust systems and many issues (air in the lines, a failed pump, or a faulty thermostat) can be repaired relatively inexpensively. But when a boiler is consistently losing pressure, the heat exchanger is showing signs of cracking, or efficiency has dropped substantially, replacement makes more sense. An experienced technician will give you an honest assessment of which direction to go.",
       },
       {
         type: "h2",
@@ -1533,7 +1533,7 @@ const _blogPosts = [
     body: [
       {
         type: "p",
-        text: "Duct cleaning is one of the more misunderstood services in the HVAC world. Some companies try to sell it as something every home needs on a regular schedule. The reality is more nuanced — and more useful to know.",
+        text: "Duct cleaning is one of the more misunderstood services in the HVAC world. Some companies try to sell it as something every home needs on a regular schedule. The reality is more nuanced, and more useful to know.",
       },
       {
         type: "h2",
@@ -1549,7 +1549,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Canada Mortgage and Housing Corporation (CMHC) suggests that duct cleaning is not needed on a fixed schedule for most homes. In a typical household with no special circumstances, every 3 to 5 years is more than sufficient — and many homes go longer without any meaningful impact.",
+        text: "Canada Mortgage and Housing Corporation (CMHC) suggests that duct cleaning is not needed on a fixed schedule for most homes. In a typical household with no special circumstances, every 3 to 5 years is more than sufficient, and many homes go longer without any meaningful impact.",
       },
       {
         type: "p",
@@ -1562,11 +1562,11 @@ const _blogPosts = [
       {
         type: "list",
         items: [
-          "After a renovation — construction creates enormous amounts of drywall dust, sawdust, and debris that can get into your duct system",
-          "Moving into a home you didn't build or renovate — you don't know the previous owners' maintenance habits",
+          "After a renovation: construction creates enormous amounts of drywall dust, sawdust, and debris that can get into your duct system",
+          "Moving into a home you didn't build or renovate. You don't know the previous owners' maintenance habits",
           "Evidence of mould inside the ducts or on other HVAC components",
           "Visible dust or debris blowing from the vents",
-          "Pest infestation — mice or insects nesting in ductwork is a serious problem that warrants professional cleaning",
+          "Pest infestation: mice or insects nesting in ductwork is a serious problem that warrants professional cleaning",
           "Family members with allergies or respiratory conditions that seem to worsen indoors",
           "The system hasn't been cleaned in more than five years and has been running continuously",
         ],
@@ -1591,11 +1591,11 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Duct cleaning alone won't fix an airflow problem caused by a poorly designed duct system, a failing blower motor, or an undersized furnace. A good HVAC technician looks at the whole picture — not just the ducts. If the root of the problem is elsewhere in the system, cleaning the ducts gives you temporary results at best.",
+        text: "Duct cleaning alone won't fix an airflow problem caused by a poorly designed duct system, a failing blower motor, or an undersized furnace. A good HVAC technician looks at the whole picture, not just the ducts. If the root of the problem is elsewhere in the system, cleaning the ducts gives you temporary results at best.",
       },
       {
         type: "p",
-        text: "If you're noticing signs that your ductwork or system isn't performing well, Tom at FixAir will assess the whole system honestly and recommend what actually needs to be done — including whether duct cleaning is the right next step.",
+        text: "If you're noticing signs that your ductwork or system isn't performing well, Tom at FixAir will assess the whole system honestly and recommend what actually needs to be done, including whether duct cleaning is the right next step.",
       },
     ],
   },
