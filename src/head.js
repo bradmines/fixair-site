@@ -176,9 +176,9 @@ function webSiteSchema() {
 
 function headForHome(route) {
   const canonical = canonicalFor(route)
-  const title = 'FixAir Heating and Air Conditioning | 24/7 Niagara HVAC'
+  const title = 'FixAir Heating and Air Conditioning | Welland & Niagara HVAC'
   const description =
-    'FixAir Heating and Air Conditioning: residential HVAC across Niagara for 25+ years. Furnaces, AC, ductless and water heaters. Call Tom: 905-732-2791.'
+    'Residential furnace and AC repair and installation in Welland and across Niagara from FixAir, 25+ years. Call Tom 24/7: 905-732-2791.'
   return {
     title,
     lines: [

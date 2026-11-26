@@ -238,7 +238,7 @@ export const services = [
     metaTitle: '24/7 Emergency Furnace & AC Repair Niagara | FixAir',
     metaDescription:
       'No heat or no cooling? FixAir offers 24/7 emergency furnace and air conditioner repair for Niagara homes. Call Tom directly at 905-732-2791, day or night.',
-    h1: 'Emergency Furnace & AC Repair in Niagara \u2014 24/7',
+    h1: '24 Hour Emergency Furnace & AC Repair in Niagara',
     intro:
       "A furnace that quits at 2 a.m. in February is not a next-business-day problem. Tom answers the emergency line himself, 24/7, for no-heat and no-cooling calls across Welland, St. Catharines, Niagara Falls and the surrounding area.",
     body: [

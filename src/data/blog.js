@@ -304,10 +304,10 @@ const _blogPosts = [
     contextLinks: [
       { text: "St. Catharines", href: "/service-areas/st-catharines/" },
       { text: "Ductless systems", href: "/services/ductless-systems/" },
-      { text: "furnace", href: "/services/furnaces/" },
+      { text: "furnace", href: "/service-areas/st-catharines/furnace-repair/" },
     ],
     title: "Furnace and AC Service in St. Catharines: What Older Homes Need Before Winter",
-    metaTitle: "Furnace & AC Service St. Catharines | FixAir",
+    metaTitle: "Heating & Cooling Older St. Catharines Homes | FixAir",
     metaDescription:
       "What century homes, post-war houses and no-duct properties in St. Catharines need before the first cold snap. Call Tom: 905-732-2791.",
     serviceSlug: "furnaces",
@@ -563,7 +563,7 @@ const _blogPosts = [
       { text: "air conditioner repair", href: "/services/air-conditioners/" },
     ],
     title: "Air Conditioner Repair and Installation in Welland",
-    metaTitle: "AC Repair & Installation Welland | FixAir",
+    metaTitle: "Air Conditioner Installation & Repair Welland | FixAir",
     metaDescription:
       "What a proper AC install involves in Welland, how sizing works, and when repair beats replacement. Call Tom: 905-732-2791.",
     serviceSlug: "air-conditioners",
