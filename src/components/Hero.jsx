@@ -50,8 +50,13 @@ export default function Hero() {
             </div>
 
             <h1 className="hero-enter hero-enter-delay-1 mt-4 sm:mt-5 text-[1.85rem] leading-[1.15] sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight">
-              Your Niagara home,{' '}
-              <span className="text-brand-orange">comfortable</span> all year
+              <span className="block text-sm sm:text-base font-semibold tracking-wide text-blue-100/90">
+                FixAir furnace and AC repair in Welland and Niagara
+              </span>
+              <span className="block mt-2 sm:mt-3">
+                Your Niagara home,{' '}
+                <span className="text-brand-orange">comfortable</span> all year
+              </span>
             </h1>
 
             <p className="hero-enter hero-enter-delay-2 mt-4 text-sm sm:text-lg text-blue-100/90 leading-relaxed max-w-xl">
