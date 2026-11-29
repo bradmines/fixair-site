@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react'
 import { PHONE, PHONE_HREF } from '../constants'
 import { services } from '../data/services'
-import { locations } from '../data/locations'
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
@@ -158,20 +157,14 @@ export default function Header() {
               ))}
             </div>
 
-            {/* City pages */}
-            <div className="mt-2 pt-3 border-t border-gray-100">
-              <div className="px-3 mb-1 text-xs font-bold uppercase tracking-widest text-gray-400">Service Areas</div>
-              {locations.map(l => (
-                <a
-                  key={l.slug}
-                  href={`/service-areas/${l.slug}/`}
-                  onClick={() => setMenuOpen(false)}
-                  className="block px-3 py-2 text-sm font-semibold text-gray-600 hover:text-brand-blue hover:bg-blue-50 rounded-lg transition"
-                >
-                  {l.name}
-                </a>
-              ))}
-            </div>
+            {/* One link to the service area section instead of a long city list */}
+            <a
+              href="/#area"
+              onClick={() => setMenuOpen(false)}
+              className="mt-2 pt-3 border-t border-gray-100 block px-3 py-2.5 text-base font-semibold text-gray-700 hover:text-brand-blue hover:bg-blue-50 rounded-lg transition"
+            >
+              Service Areas
+            </a>
 
             <a
               href={PHONE_HREF}

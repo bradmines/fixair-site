@@ -9,6 +9,7 @@ import RelatedArticles, { articlesForLocation } from '../components/RelatedArtic
 import { services } from '../data/services'
 import { cityServices, cityServicesForCity } from '../data/cityServices'
 import { PHONE, PHONE_HREF } from '../constants'
+import { GlanceCard, SectionCards, MoreDetail, CallBand } from '../components/Scannable'
 
 const TRUST = ['Licensed & Insured', '25+ Years Experience', '5.0★ on Google', 'Residential Only']
 
@@ -24,6 +25,10 @@ export default function LocationPage({ location }) {
       .map(r => cityServices.find(cs => cs.citySlug === r.citySlug && cs.slug === r.slug))
       .filter(Boolean),
   ]
+
+  // Same short, scannable layout as the newer city+service pages when the
+  // location carries `sections`; older hubs keep their paragraph layout.
+  const scannable = Array.isArray(location.sections) && location.sections.length > 0
 
   return (
     <>
@@ -88,6 +93,9 @@ export default function LocationPage({ location }) {
 
             {/* Right: quick facts card */}
             <div className="relative lg:pl-6">
+              {location.glance ? (
+                <GlanceCard title={`Serving ${location.name}`} rows={location.glance} />
+              ) : (
               <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-7 md:p-8 shadow-2xl">
                 <div className="text-xs font-bold uppercase tracking-widest text-blue-200 mb-5">
                   Serving {location.name}
@@ -115,16 +123,20 @@ export default function LocationPage({ location }) {
                   Request a free quote
                 </a>
               </div>
+              )}
             </div>
           </div>
         </section>
 
         {/* ── Local detail: white sheet curving up over the hero ───── */}
         <section className="relative z-10 -mt-12 md:-mt-16 bg-white rounded-t-[2rem] md:rounded-t-[2.5rem] shadow-[0_-20px_60px_-30px_rgba(0,0,0,0.25)]">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-20 pb-16 md:pb-20">
+          <div className={`${scannable ? 'max-w-5xl' : 'max-w-3xl'} mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-20 pb-16 md:pb-20`}>
             <div className="inline-block bg-brand-blue/10 text-brand-blue text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">
               Local HVAC in {location.name}
             </div>
+            {scannable ? (
+              <SectionCards sections={location.sections} />
+            ) : (
             <div className="space-y-5">
               {location.localDetail.map((p, i) => (
                 <p key={i} className="text-gray-600 leading-relaxed text-lg">
@@ -132,6 +144,7 @@ export default function LocationPage({ location }) {
                 </p>
               ))}
             </div>
+            )}
 
             {location.neighbourhoods && location.neighbourhoods.length > 0 && (
               <div className="mt-8">
@@ -176,6 +189,13 @@ export default function LocationPage({ location }) {
                   ))}
                 </div>
               </div>
+            )}
+
+            {scannable && (
+              <>
+                <MoreDetail label={`More about HVAC in ${location.name}`} paragraphs={location.localDetail} />
+                <CallBand heading={location.callHeading || `Need heating or cooling help in ${location.name}?`} />
+              </>
             )}
           </div>
         </section>

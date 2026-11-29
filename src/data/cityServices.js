@@ -170,6 +170,46 @@ const _cityServices = [
     metaDescription:
       "Air conditioner not cooling in St. Catharines? FixAir repairs central AC and ductless units, same day when possible. Call Tom: 905-732-2791.",
     h1: "Air Conditioner Repair in St. Catharines",
+    glance: [
+      { label: "Systems", value: "Central air and ductless" },
+      { label: "Areas", value: "Port Dalhousie, Merritton, Grantham, Glenridge" },
+      { label: "Common fixes", value: "Capacitors, contactors, fan motors, frozen coils" },
+      { label: "Google rating", value: "5.0 ★ (29 reviews)" },
+    ],
+    sections: [
+      {
+        heading: "Central air stopped cooling?",
+        bullets: [
+          "Failed run capacitor or stuck contactor",
+          "Dead condenser fan motor",
+          "Indoor coil frozen by an old filter",
+          "Parts on the truck, most fixed in one visit",
+        ],
+      },
+      {
+        heading: "Upstairs bedrooms never cool?",
+        text: "Common in older Port Dalhousie, Merritton and Facer district homes.",
+        bullets: [
+          "Ducts built for heating, not cooling",
+          "A ductless head in the problem rooms often beats another repair",
+        ],
+      },
+      {
+        heading: "Cool but damp near the lake?",
+        bullets: [
+          "A sizing and cycle-length issue, not a broken part",
+          "A bigger unit makes it worse",
+        ],
+      },
+      {
+        heading: "Book before the first heatwave",
+        bullets: [
+          "Spring checks catch marginal systems early",
+          "Far better availability than in July",
+        ],
+      },
+    ],
+    callHeading: "AC not cooling in St. Catharines?",
     intro:
       "St. Catharines cooling problems split cleanly between two kinds of house: newer builds with central air that has failed, and older homes that never had proper ductwork to begin with. Tom handles both, across Port Dalhousie, Merritton, Grantham and Glenridge.",
     body: [
@@ -424,6 +464,45 @@ const _cityServices = [
     metaDescription:
       "No heat in Fonthill or Pelham? FixAir repairs and replaces gas furnaces, from two-stage and zoned systems up. Call Tom directly: 905-732-2791.",
     h1: "Furnace Repair in Fonthill and Pelham",
+    glance: [
+      { label: "Systems", value: "Two-stage, modulating and zoned gas furnaces" },
+      { label: "Areas", value: "Fonthill, Fenwick, Ridgeville, North Pelham" },
+      { label: "Based in", value: "Welland, right next door" },
+      { label: "Google rating", value: "5.0 ★ (29 reviews)" },
+    ],
+    sections: [
+      {
+        heading: "Complex systems, diagnosed properly",
+        bullets: [
+          "Two-stage and modulating control faults",
+          "Zone dampers and panels checked before the furnace",
+          "Communicating thermostat problems",
+        ],
+      },
+      {
+        heading: "Wind and snow on high ground",
+        bullets: [
+          "Sidewall vents pushed into lockout in storms",
+          "Vent pipes that drift shut with snow",
+          "Check both pipes outside before you call",
+        ],
+      },
+      {
+        heading: "Newer Pelham homes",
+        bullets: [
+          "Failed condensate pumps and blocked lines are common and cheap to fix",
+          "Note the furnace status light or fault code for Tom",
+        ],
+      },
+      {
+        heading: "Repair or replace",
+        bullets: [
+          "Honest numbers on both options",
+          "No pressure to replace good equipment",
+        ],
+      },
+    ],
+    callHeading: "No heat in Fonthill or Pelham?",
     intro:
       "Fonthill has a lot of larger homes with more complicated heating systems than the regional average: two-stage furnaces, zoning, and multiple thermostats. Tom repairs residential furnaces across Fonthill village, Fenwick, Ridgeville and North Pelham.",
     body: [
@@ -627,6 +706,47 @@ const _cityServices = [
     metaDescription:
       "Propane and gas furnace repair, replacement and installation across Wainfleet, Long Beach and Winger, from Tom himself. Call 905-732-2791.",
     h1: "Furnace Repair and Installation in Wainfleet",
+    glance: [
+      { label: "Fuels", value: "Propane and natural gas" },
+      { label: "Areas", value: "Village, Long Beach, Winger, Marshville, Chambers Corners" },
+      { label: "Based in", value: "Welland, right next door" },
+      { label: "Google rating", value: "5.0 ★ (29 reviews)" },
+    ],
+    sections: [
+      {
+        heading: "Check this before you call",
+        bullets: [
+          "Propane tank gauge: a low tank makes the furnace lock out",
+          "Power: every furnace needs electricity to run",
+          "Both vent pipes outside clear of snow",
+        ],
+      },
+      {
+        heading: "Propane done right",
+        bullets: [
+          "Correct orifices and supply pressure",
+          "Past fuel conversions checked for safety",
+        ],
+      },
+      {
+        heading: "Lakeshore and farmhouse homes",
+        bullets: [
+          "Converted cottages lose heat faster than their size suggests",
+          "Farmhouse ductwork layered in over generations",
+          "Furnaces sized to real heat loss",
+        ],
+      },
+      {
+        heading: "Replacement and installation",
+        bullets: [
+          "Sidewall vents placed out of lake wind and drifts",
+          "Water heater checked when the chimney is retired",
+          "Condensate drain that will not freeze",
+          "Fuel setup confirmed before start-up",
+        ],
+      },
+    ],
+    callHeading: "Furnace trouble in Wainfleet?",
     intro:
       "Wainfleet is rural, and rural heating is its own trade. Much of the township sits outside the natural gas network, so propane furnaces are as common here as gas ones, from the village out to Long Beach, Winger, Marshville and Chambers Corners.",
     body: [
@@ -683,40 +803,62 @@ const _cityServices = [
       "AC not cooling in Wainfleet, Long Beach or Winger? Tom repairs and replaces central air and ductless units on rural and lakeside homes. Call 905-732-2791.",
     h1: "Air Conditioner Repair in Wainfleet",
     intro:
-      "Wainfleet air conditioners work in conditions a subdivision unit never sees: field dust, shoreline sand, long rural power lines and damp ground. Tom repairs and replaces central air and ductless systems across the township, from the village to Long Beach, Winger, Marshville and Chambers Corners.",
-    body: [
-      "Most of the AC calls Tom takes in Wainfleet come down to what is around the outdoor unit rather than what is inside it. A condenser on a farm property sits downwind of tilled fields, hay and gravel lanes, and the coil pulls that dust in all summer. Along Lakeshore Road and the Long Beach shoreline it is fine sand and cottonwood fluff instead. Either way, a packed coil cannot shed heat, so the compressor runs hotter, the house cools slower and the system starts tripping on high pressure in the first real heatwave. A proper coil cleaning is often the whole repair, and it costs a small fraction of the new unit some homeowners were expecting to buy.",
-      "Power quality is the other rural pattern. Wainfleet properties sit at the end of long distribution lines, and summer storms bring outages, flickers and voltage dips that suburban homes ride through without noticing. Each of those events is hard on the run capacitor and the contactor, the two parts that fail most often in any air conditioner. The classic symptom is a fan that spins while the compressor hums and never starts, or an outdoor unit that is silent while the indoor blower runs. Tom carries those parts on the truck, so a capacitor or contactor failure is normally fixed on the first visit.",
-      "Rural equipment also attracts wildlife. Mice nest in the warm, sheltered space inside a condenser over the winter and chew low-voltage wiring, and wasps build in disconnect boxes and control panels. When an air conditioner that worked last September will not start in June, chewed thermostat wire between the house and the outdoor unit is a common cause, and it is a cheaper repair than it first appears.",
-      "Humidity is a bigger factor here than the thermometer suggests. Low ground, the Wainfleet bog, farm drainage, the lake to the south and basements on well-water properties that were never fully dry all add moisture the air conditioner has to remove. An oversized unit makes this worse, because it hits the thermostat setting quickly and shuts off before it has run long enough to pull water out of the air. If your house is cool but still feels clammy, the answer is usually sizing, airflow or fan settings, not a bigger machine.",
-      "A lot of Wainfleet housing was never built for central air. Century farmhouses on the concession roads often have heating ductwork that was added long after construction, with long runs and small returns, and converted cottages along the shore may have no ductwork at all. In those homes a ductless mini-split is frequently the better repair-or-replace answer: no ducts to run, quiet heads in the rooms that need them, and strong dehumidification. Ductless work is one of Tom's specialities, and he services and repairs existing mini-splits as well as installing new ones.",
-      "When repair stops making sense, Tom says so. An air conditioner that still runs on R-22, a refrigerant no longer made for new equipment, gets expensive to recharge every time it leaks, and a unit with a failed compressor past its middle age is rarely worth rebuilding. In that case you get an honest replacement quote sized to your house, not to the floor area on a listing. Air conditioner installation in Wainfleet means a pad set level on ground that often stays soft into spring, the condenser placed out of the worst of the field dust and drifting sand where the lot allows, a properly sized electrical disconnect and refrigerant lines that are pressure-tested and evacuated before the system is charged.",
-      "Wainfleet borders Welland, which is FixAir home base, so despite being rural it is one of the shorter drives Tom makes. When you call, you talk to Tom, and he will walk you through the quick checks first: the breaker and the outdoor disconnect, the furnace filter, and whether the outdoor fan is turning. Sometimes that solves it over the phone. If it does not, he comes out with a realistic arrival time and the parts that fail most often already on the truck.",
+      "Air conditioner repair in Wainfleet for central air and ductless systems on rural and lakeside homes. Tom diagnoses it once and fixes it properly.",
+    glance: [
+      { label: "Systems", value: "Central air and ductless" },
+      { label: "Areas", value: "Village, Long Beach, Winger, Marshville, Chambers Corners" },
+      { label: "Based in", value: "Welland, right next door" },
+      { label: "Google rating", value: "5.0 ★ (29 reviews)" },
     ],
-    highlights: [
-      "Central air and ductless repair across the township",
-      "Coil cleaning for field dust, sand and cottonwood",
-      "Capacitor and contactor failures fixed on the first visit",
-      "Chewed wiring and nesting damage traced and repaired",
-      "Humidity and short-cycling problems sorted properly",
-      "Honest repair-or-replace advice and AC installation",
+    sections: [
+      {
+        heading: "Common Wainfleet AC problems",
+        text: "Rural and shoreline units fail for different reasons than town ones.",
+        bullets: [
+          "Coils packed with field dust, shoreline sand or cottonwood",
+          "Capacitors and contactors worn out by storms and power dips",
+          "Wiring chewed by mice, wasps nesting in the disconnect",
+        ],
+      },
+      {
+        heading: "House cool but clammy?",
+        text: "The bog, the lake and damp basements add moisture your AC has to remove.",
+        bullets: [
+          "Oversized units shut off before they dry the air",
+          "Usually fixed with sizing, airflow or fan settings",
+          "A bigger unit makes it worse, not better",
+        ],
+      },
+      {
+        heading: "No ducts? Go ductless",
+        bullets: [
+          "Good fit for farmhouses and converted cottages",
+          "Quiet heads only in the rooms that need them",
+          "Ductless repair and installation is a Tom speciality",
+        ],
+      },
+      {
+        heading: "Repair or replace",
+        bullets: [
+          "Common parts carried on the truck for first-visit fixes",
+          "R-22 units get costly to recharge every time they leak",
+          "New AC installation sized to your house, not the listing",
+        ],
+      },
     ],
+    callHeading: "AC not cooling in Wainfleet?",
     faqs: [
       {
         q: "My outdoor unit hums but the fan does not spin. What is wrong?",
-        a: "Most often a failed run capacitor, sometimes a failed contactor or fan motor. Rural Wainfleet properties see more storms, outages and voltage dips than town homes, and those are hard on capacitors. Turn the system off at the thermostat so the compressor is not straining, and call Tom at 905-732-2791. It is usually a first-visit repair.",
+        a: "Usually a failed capacitor or contactor. Turn the system off at the thermostat and call Tom. It is normally fixed in one visit.",
       },
       {
-        q: "Is it worth cleaning my AC coil, or do I need a new unit?",
-        a: "On farm and shoreline properties a dirty outdoor coil is one of the most common reasons an air conditioner seems to be dying. Cleaning it often brings most of the lost cooling back. Tom will check the coil, the refrigerant pressures and the electrical parts before recommending replacement.",
+        q: "Is it worth cleaning my AC coil instead of replacing the unit?",
+        a: "Often, yes. On farm and shoreline lots a dirty coil is one of the top reasons an AC seems to be dying. Tom checks it before recommending a new unit.",
       },
       {
-        q: "My cottage on the lake has no ductwork. Can it still have air conditioning?",
-        a: "Yes. A ductless mini-split is usually the best fit for a converted cottage or a farmhouse without ducts. It cools and dehumidifies well, runs quietly and does not require opening walls to run ductwork. Tom installs and services ductless systems throughout Wainfleet.",
-      },
-      {
-        q: "Do you install new air conditioners in Wainfleet too?",
-        a: "Yes. If your system is past repair, Tom quotes a replacement sized to your home, explains the options honestly and handles the installation himself. Call 905-732-2791 or use the contact form.",
+        q: "Do you install new air conditioners in Wainfleet?",
+        a: "Yes. If yours is past repair, Tom quotes a replacement sized to your home and installs it himself.",
       },
     ],
   },
@@ -732,6 +874,44 @@ const _cityServices = [
     metaDescription:
       "AC repair and installation in Dunnville, Cayuga, Caledonia, Hagersville and Jarvis. Honest diagnosis. Call Tom: 905-732-2791.",
     h1: "Air Conditioner Repair in Haldimand County",
+    glance: [
+      { label: "Systems", value: "Central air and ductless" },
+      { label: "Areas", value: "Dunnville and nearby communities" },
+      { label: "Further in?", value: "Call first to check" },
+      { label: "Google rating", value: "5.0 ★ (29 reviews)" },
+    ],
+    sections: [
+      {
+        heading: "Diagnosed once, done right",
+        bullets: [
+          "Questions on the phone so the likely parts come on the truck",
+          "Capacitors, contactors, fan motors, frozen coils",
+        ],
+      },
+      {
+        heading: "Upstairs never cools?",
+        bullets: [
+          "Central air added to ducts built for heating",
+          "A distribution problem, not a failing AC",
+          "Ductless is often the fix for farmhouses with no ducts",
+        ],
+      },
+      {
+        heading: "Farm dust and fouled coils",
+        bullets: [
+          "Chaff and dust pack outdoor coils in one season",
+          "A proper coil cleaning often brings the cooling back",
+        ],
+      },
+      {
+        heading: "Humid near the river and lake",
+        bullets: [
+          "Correct sizing removes moisture as it cools",
+          "A bigger unit makes damp worse",
+        ],
+      },
+    ],
+    callHeading: "AC trouble in Haldimand County?",
     intro:
       "Haldimand County is spread out, and homeowners here have fewer residential HVAC specialists to choose from than anyone in Niagara. Tom repairs central air and ductless systems across Dunnville, Cayuga, Caledonia, Hagersville and Jarvis.",
     body: [
@@ -783,40 +963,63 @@ const _cityServices = [
       "New central air or ductless AC for homes in Dunnville and nearby Haldimand communities. Sized to your house, installed by Tom himself. Call 905-732-2791.",
     h1: "Air Conditioner Installation in Haldimand County",
     intro:
-      "Tom installs central air conditioners and ductless mini-splits for homeowners in the Haldimand communities closest to Niagara, including Dunnville and the Lake Erie shoreline toward Lowbanks and Port Maitland. Further into the county? Call first and he will tell you honestly whether he can take the job.",
-    body: [
-      "A new air conditioner is a fifteen-year decision, and most of what makes it a good one happens before the equipment arrives. The first question is not which brand, it is how much cooling the house actually needs. Tom sizes the system to the home: its insulation, windows, sun exposure, ceiling heights and how the ductwork is laid out. Square footage alone is how a lot of Haldimand homes ended up with units that are too big, and an oversized air conditioner is not a safety margin. It cools the air quickly, shuts off before it has removed much moisture, and leaves the house cold and clammy at the same time.",
-      "That matters more here than in most places. The Grand River runs right through Dunnville, and the Lake Erie shoreline is only a few minutes south, so summer humidity is a bigger part of the load than the temperature alone suggests. A correctly sized unit, or a variable-speed system that can run long and low, takes water out of the air as it cools. Older homes near the river, and rural properties with damp basements or well water, benefit most from getting this part right.",
-      "The second question is what kind of system suits the house. If you already have a forced-air furnace with ductwork that reaches every room, a central air conditioner matched to that furnace is usually the straightforward answer. The indoor coil sits on top of the furnace, so Tom checks that the furnace blower can move enough air for the new coil and that the return air is not undersized, which is the most common reason a new AC never cools the upstairs bedrooms in older Dunnville homes.",
-      "A lot of Haldimand housing does not fit that picture. Century farmhouses on the concession roads, cottages along the lakeshore that have been converted to year-round use, and additions built long after the original house often have no ductwork, or ducts that were only ever designed to carry heat. Running new ducts through finished walls is disruptive and expensive. A ductless mini-split puts a quiet indoor head in each room or zone that needs it, connected to one outdoor unit by a small refrigerant line, and it dehumidifies well. Ductless installation is one of Tom's specialities, and in many county homes it is the better choice rather than the compromise.",
-      "Placement of the outdoor unit gets more thought on a rural or shoreline lot. Condensers next to tilled fields, gravel lanes or hay storage pull in dust and chaff all summer, and units near the beach collect blown sand. Tom sets the condenser where the lot allows it to breathe, on a level pad that will not settle, clear of dryer vents and roof runoff, and with service room on every side. He also looks at the electrical panel. Some older homes have limited capacity, and if the panel needs work before a new air conditioner can go in, he will tell you up front rather than on install day.",
-      "On installation day the old equipment is removed, the new coil and condenser are set, and the refrigerant lines are run, pressure-tested and evacuated before the system is charged. Tom then checks the charge and airflow with the system running, sets up the thermostat with you, and walks you through filter changes and what normal operation sounds like. You deal with the same person from the first phone call to the final check, with no rotating crews and no sales pitch.",
-      "Spring is the best time to book. The first heatwave brings every failing air conditioner in the region to the phone in the same week, and installation lead times stretch. If your current unit is old, leaking refrigerant or running on R-22, planning the replacement before the hot weather means you choose the timing instead of the weather choosing it for you. Call Tom at 905-732-2791 for an honest quote.",
+      "Air conditioner installation for Haldimand County homes near Niagara, from Dunnville to the Lake Erie shore. Sized to your house and installed by Tom himself.",
+    glance: [
+      { label: "Systems", value: "Central air and ductless mini-splits" },
+      { label: "Areas", value: "Dunnville, Lowbanks, Port Maitland" },
+      { label: "Further in?", value: "Call first to check" },
+      { label: "Quotes", value: "Free, no pressure" },
+      { label: "Google rating", value: "5.0 ★ (29 reviews)" },
     ],
-    highlights: [
-      "Central air matched to your existing furnace",
-      "Ductless mini-splits for homes without ductwork",
-      "Sized to the house, not just the square footage",
-      "Humidity control for homes near the river and lake",
-      "Outdoor unit placed for dusty and shoreline lots",
-      "Installed and commissioned by Tom himself",
+    sections: [
+      {
+        heading: "Sized for Haldimand humidity",
+        text: "The Grand River and Lake Erie make summers damp. An oversized unit cools fast but leaves the house clammy.",
+        bullets: [
+          "Sized to your house, not just square footage",
+          "Variable-speed options that run long and dry the air",
+          "Coil matched to your furnace and blower",
+        ],
+      },
+      {
+        heading: "Central air or ductless?",
+        bullets: [
+          "Central air: best when ducts already reach every room",
+          "Ductless: farmhouses, converted cottages, additions",
+          "Ductless installation is one of Tom's specialities",
+        ],
+      },
+      {
+        heading: "Built for rural and shoreline lots",
+        bullets: [
+          "Outdoor unit placed away from field dust and blown sand",
+          "Level pad that will not settle",
+          "Electrical panel checked up front, not on install day",
+        ],
+      },
+      {
+        heading: "What install day looks like",
+        bullets: [
+          "Old equipment removed, new coil and condenser set",
+          "Lines pressure-tested and evacuated before charging",
+          "Charge and airflow checked with the system running",
+          "Thermostat set up and walked through with you",
+        ],
+      },
     ],
+    callHeading: "Planning a new air conditioner?",
     faqs: [
       {
         q: "Which parts of Haldimand County do you install in?",
-        a: "Tom works in the Haldimand communities closest to Niagara, such as Dunnville and the shoreline toward Lowbanks and Port Maitland. Haldimand is a large county, so if you are further in, call 905-732-2791 and he will tell you honestly whether he can take the job and when.",
+        a: "The communities closest to Niagara, like Dunnville and the shore toward Lowbanks and Port Maitland. Further in? Call 905-732-2791 and Tom will tell you honestly if he can take the job.",
       },
       {
         q: "Central air or ductless: which is better for my house?",
-        a: "If you have a forced-air furnace with ductwork that reaches every room, central air is usually the simplest choice. If the house has no ducts, or the ducts never cooled the upstairs properly, a ductless mini-split often performs better and avoids opening walls. Tom will look at the house and give you a straight recommendation.",
+        a: "If your ducts reach every room, central air is usually simplest. No ducts, or an upstairs that never cooled? Ductless often works better. Tom will give you a straight answer.",
       },
       {
-        q: "Why not just install a bigger air conditioner to be safe?",
-        a: "An oversized unit cools the house quickly and shuts off before it has removed much humidity, which leaves rooms cold and damp, and the constant starting and stopping shortens its life. Near the Grand River and Lake Erie that humidity matters. A correctly sized system is more comfortable and lasts longer.",
-      },
-      {
-        q: "How do I get a quote for a new air conditioner?",
-        a: "Call Tom at 905-732-2791 or use the contact form. Quotes are free, and he will explain the options and what each one costs before you commit to anything.",
+        q: "When is the best time to book?",
+        a: "Spring. The first heatwave fills every installer's calendar in the same week.",
       },
     ],
   },
@@ -832,40 +1035,61 @@ const _cityServices = [
       "New high-efficiency gas furnace for homes in Dunnville and nearby Haldimand communities. Honest sizing and a clean install by Tom. Call 905-732-2791.",
     h1: "Furnace Installation in Haldimand County",
     intro:
-      "Tom replaces and installs residential gas furnaces for homeowners in the Haldimand communities closest to Niagara, including Dunnville and the lakeshore toward Lowbanks and Port Maitland. If you are further into the county, call first and he will tell you straight whether he can take the job.",
-    body: [
-      "Most furnace installations start with a decision rather than a breakdown. The furnace is twenty years old, a repair quote has just come in at a third of the price of a new unit, or the heat exchanger has been flagged on an inspection. Tom's job at that point is to give you an honest answer. If the furnace has good years left, he will repair it and say so. If it does not, he will quote a replacement and explain why, with no pressure to sign on the spot.",
-      "Sizing comes first. A furnace should match the heat loss of your house, which depends on insulation, windows, air leakage and layout, not just floor area. Many older homes in Dunnville and along the Grand River were heated for decades by furnaces far larger than they needed, often because the original equipment was sized for a drafty house that has since had new windows and insulation. An oversized furnace short-cycles: it heats the house in quick bursts, shuts off and fires again, which is hard on the igniter, blower and heat exchanger and leaves uneven temperatures between rooms. A correctly sized high-efficiency furnace runs longer, quieter and more evenly.",
-      "Venting is where a lot of installs in older county homes get complicated. A high-efficiency condensing furnace vents through plastic pipe out a side wall rather than up the old masonry chimney. That is a good thing, but it can leave a gas water heater alone in a chimney that was sized for two appliances, which can cause poor drafting and condensation. Tom checks that before the job, not after, and explains the options. On lakeshore properties he also places the vent terminations away from the prevailing wind and where snow will not drift over them, because a blocked intake or exhaust is one of the most common reasons a new furnace locks out on a stormy night.",
-      "High-efficiency furnaces also produce condensate, a steady trickle of mildly acidic water that has to drain somewhere. In a basement with a floor drain that is simple. In a finished basement, a crawlspace or an older farmhouse cellar it may need a condensate pump and a protected line, and in a cold space the line has to be kept from freezing. These details are a big part of whether a furnace runs trouble-free for fifteen years or calls you down to the basement every winter.",
-      "The ductwork matters as much as the furnace. Older Haldimand homes often have small return air ducts, long runs to the far bedrooms or duct systems extended over the years with each renovation. A new variable-speed furnace can make up for some of that, but if the returns are badly undersized, the new furnace will be noisy and work harder than it should. Tom looks at the whole system and tells you if a small duct change would make a real difference.",
-      "If your home is not on natural gas, tell Tom what it heats with now when you call, and he will tell you honestly what he can and cannot do for it. Homes with no ductwork, or rooms the furnace has never reached, are often good candidates for a ductless mini-split alongside the existing heating, and ductless systems are one of Tom's specialities.",
-      "On installation day the old furnace is disconnected and removed, the new unit is set, and the gas, venting, condensate and electrical connections are made. Tom then starts the furnace, checks the gas pressure, combustion and temperature rise, confirms every safety control works, and walks you through the thermostat and filter. It is Tom on the job from the quote to the final check. The best time to plan a replacement is before the first cold snap, when nothing is urgent and you can choose the timing. Call 905-732-2791.",
+      "Furnace installation for Haldimand County homes near Niagara, including Dunnville and the lakeshore. High-efficiency gas furnaces, sized properly and installed by Tom himself.",
+    glance: [
+      { label: "Equipment", value: "High-efficiency gas furnaces" },
+      { label: "Areas", value: "Dunnville, Lowbanks, Port Maitland" },
+      { label: "Further in?", value: "Call first to check" },
+      { label: "Quotes", value: "Free, no pressure" },
+      { label: "Google rating", value: "5.0 ★ (29 reviews)" },
     ],
-    highlights: [
-      "High-efficiency gas furnace replacement",
-      "Sized to your home's heat loss, not floor area",
-      "Sidewall venting placed out of wind and snow drift",
-      "Orphaned water heater and chimney checks",
-      "Condensate drain and pump set up properly",
-      "Installed and tested by Tom himself",
+    sections: [
+      {
+        heading: "The right size, not the biggest",
+        text: "Many older Dunnville homes still run furnaces sized for a draftier house.",
+        bullets: [
+          "Oversized furnaces short-cycle and wear out early",
+          "Sized to your home's heat loss, not floor area",
+          "Longer, quieter, more even heat",
+        ],
+      },
+      {
+        heading: "Venting done right",
+        bullets: [
+          "Sidewall vents placed out of lake wind and snow drift",
+          "Water heater checked when the old chimney is retired",
+        ],
+      },
+      {
+        heading: "Condensate and ductwork",
+        bullets: [
+          "Drain or pump set up so it will not freeze or back up",
+          "Undersized returns flagged before they cause noise",
+        ],
+      },
+      {
+        heading: "What install day looks like",
+        bullets: [
+          "Old furnace disconnected and removed",
+          "Gas, vent, drain and electrical connected",
+          "Gas pressure, combustion and safety controls tested",
+          "Thermostat and filter walked through with you",
+        ],
+      },
     ],
+    callHeading: "Thinking about a new furnace?",
     faqs: [
       {
         q: "Which parts of Haldimand County do you install furnaces in?",
-        a: "Tom works in the Haldimand communities closest to Niagara, such as Dunnville and the lakeshore toward Lowbanks and Port Maitland. Haldimand is a big county, so if you are further in, call 905-732-2791 and he will tell you honestly whether he can take the job and when.",
+        a: "The communities closest to Niagara, like Dunnville and the lakeshore toward Lowbanks and Port Maitland. Further in? Call 905-732-2791 and Tom will tell you honestly if he can take the job.",
       },
       {
         q: "Should I repair my old furnace or replace it?",
-        a: "It depends on the age of the furnace, the cost of the repair and the condition of the heat exchanger. As a rough guide, an expensive repair on a furnace past fifteen years old is often better spent on a replacement. Tom gives you both options and an honest recommendation.",
+        a: "It depends on age, repair cost and the heat exchanger. Tom gives you both options and an honest recommendation.",
       },
       {
-        q: "Will a new furnace still use my chimney?",
-        a: "A high-efficiency furnace vents through plastic pipe out a side wall, not the chimney. If a gas water heater shares that chimney, it may be left venting alone through a flue that is now too large for it. Tom checks this before installation and explains the options.",
-      },
-      {
-        q: "Do quotes cost anything?",
-        a: "No. Quotes are free and come with a clear explanation of what is included. Call Tom at 905-732-2791 or use the contact form.",
+        q: "My home is not on natural gas. Can you help?",
+        a: "Tell Tom what heats it now and he will tell you straight what he can do. Ductless mini-splits are often a good add-on for rooms the heating never reaches.",
       },
     ],
   },

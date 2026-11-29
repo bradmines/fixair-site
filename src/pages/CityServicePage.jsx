@@ -10,6 +10,7 @@ import { cityServicesForCity, cityServicesForService } from '../data/cityService
 import { services } from '../data/services'
 import { locations } from '../data/locations'
 import { PHONE, PHONE_HREF } from '../constants'
+import { GlanceCard, SectionCards, MoreDetail, CallBand } from '../components/Scannable'
 
 const TRUST = ['Licensed & Insured', '25+ Years Experience', '5.0★ on Google', 'Residential Only']
 
@@ -27,6 +28,11 @@ export default function CityServicePage({ page }) {
   const nearby = cityServicesForService(page.parentService).filter(
     cs => cs.citySlug !== page.citySlug
   )
+
+  // Pages with `sections` use the short, scannable layout (glance card, bullet
+  // sections, call band). Any long-form `body` they still carry is kept on the
+  // page inside a collapsed "More about" panel rather than as a wall of text.
+  const scannable = Array.isArray(page.sections) && page.sections.length > 0
 
   return (
     <>
@@ -88,6 +94,9 @@ export default function CityServicePage({ page }) {
 
             {/* Right: what we fix card */}
             <div className="relative lg:pl-6">
+              {page.glance ? (
+                <GlanceCard title={`${page.service} in ${page.city}`} rows={page.glance} />
+              ) : (
               <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-7 md:p-8 shadow-2xl">
                 <div className="text-xs font-bold uppercase tracking-widest text-blue-200 mb-5">
                   {page.service} in {page.city}
@@ -109,16 +118,24 @@ export default function CityServicePage({ page }) {
                   Or call {PHONE}
                 </a>
               </div>
+              )}
             </div>
           </div>
         </section>
 
         {/* ── Body copy: white sheet curving up over the hero ──────── */}
         <section className="relative z-10 -mt-12 md:-mt-16 bg-white rounded-t-[2rem] md:rounded-t-[2.5rem] shadow-[0_-20px_60px_-30px_rgba(0,0,0,0.25)]">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-20 pb-16 md:pb-20">
+          <div className={`${scannable ? 'max-w-5xl' : 'max-w-3xl'} mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-20 pb-16 md:pb-20`}>
             <div className="inline-block bg-brand-blue/10 text-brand-blue text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">
               {page.service} in {page.city}
             </div>
+            {scannable ? (
+              <>
+                <SectionCards sections={page.sections} />
+                <MoreDetail label={`More about ${page.service.toLowerCase()} in ${page.city}`} paragraphs={page.body} />
+                <CallBand heading={page.callHeading || `Need ${page.service.toLowerCase()} in ${page.city}?`} />
+              </>
+            ) : (
             <div className="space-y-5">
               {page.body.map((p, i) => (
                 <p key={i} className="text-gray-600 leading-relaxed text-lg">
@@ -126,6 +143,7 @@ export default function CityServicePage({ page }) {
                 </p>
               ))}
             </div>
+            )}
 
             {/* Links up to both parent pages. */}
             <div className="mt-10 grid sm:grid-cols-2 gap-4">
