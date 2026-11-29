@@ -281,7 +281,7 @@ should change - same reasoning that removed the schema.
 | Where | Question |
 |---|---|
 | `cityServices.js:631` | **Does Tom service oil-fired equipment, or refer it out?** The most important of these. The page body, highlights and meta description now all avoid claiming oil service; if he does offer it, this is a selling point currently left on the table. |
-| `cityServices.js:685` | How far into Haldimand County will he travel, and what response window? Dunnville and Caledonia are very different distances. |
+| `cityServices.js` (Haldimand AC repair) | RESOLVED 2026-11-30: Tom serves all of Haldimand County (Dunnville, Caledonia, Cayuga, Hagersville, Jarvis). He also serves Niagara-on-the-Lake / Virgil and offers 24/7 emergency service. |
 | `cityServices.js:131` | "Roughly a half-hour" drive to St. Catharines is my estimate, not verified. |
 | `cityServices.js:80` | Does he want an explicit same-day commitment stated for Welland AC? |
 | `cityServices.js:231` | Does he want an explicit drive-time figure for Niagara Falls? |

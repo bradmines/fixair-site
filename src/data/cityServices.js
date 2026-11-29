@@ -870,14 +870,14 @@ const _cityServices = [
     service: "Air Conditioner Repair",
     parentService: "air-conditioners",
     image: "/blog/hvac-haldimand.jpg",
-    metaTitle: "AC Repair Haldimand County and Dunnville | FixAir",
+    metaTitle: "AC Repair Haldimand County and Caledonia | FixAir",
     metaDescription:
       "AC repair and installation in Dunnville, Cayuga, Caledonia, Hagersville and Jarvis. Honest diagnosis. Call Tom: 905-732-2791.",
     h1: "Air Conditioner Repair in Haldimand County",
     glance: [
       { label: "Systems", value: "Central air and ductless" },
-      { label: "Areas", value: "Dunnville and nearby communities" },
-      { label: "Further in?", value: "Call first to check" },
+      { label: "Areas", value: "All of Haldimand County" },
+      { label: "Including", value: "Dunnville, Caledonia, Cayuga, Hagersville, Jarvis" },
       { label: "Google rating", value: "5.0 ★ (29 reviews)" },
     ],
     sections: [
@@ -921,7 +921,7 @@ const _cityServices = [
       "The rural half of the county is farm and acreage property along the concession roads and out toward the Lake Erie shoreline, and these homes are frequently outside the natural gas network entirely. That matters less for the air conditioner itself, which runs on electricity regardless, but it matters a great deal for any conversation about replacing heating and cooling together as a matched system. It also means the older farmhouses often have no usable ductwork at all, or ductwork so compromised that forcing cooling through it was never going to work. Those homes are among the best candidates for ductless equipment anywhere in the service area, and ductless work is one of Tom's specialities.",
       "Agricultural surroundings are hard on outdoor units in a way suburban yards are not. Condensers on rural Haldimand properties ingest chaff, seed, dust and grass in volumes that pack a coil within a single season, and a fouled outdoor coil cannot reject heat. The system loses capacity, the compressor runs hotter than it should, and its life shortens measurably. From inside the house this presents as an air conditioner that has simply grown tired and needs replacing. Very often it does not: a proper coil cleaning recovers performance that the homeowner had written off, and it costs a fraction of what they were bracing for.",
       "Humidity is higher across much of the county than the raw temperature suggests, because of the Grand River corridor running through Dunnville, Cayuga and Caledonia and the Lake Erie shoreline to the south. The effect is the same one seen across south Niagara: a house can hold its thermostat setpoint and still feel heavy and damp. That is a cycle-length and sizing problem rather than a broken component, and the intuitive response of fitting a larger unit makes it worse, because a bigger system reaches temperature faster, runs shorter cycles and removes less moisture. Correct sizing, or inverter-driven equipment that can run long and low, is what actually resolves it. Many rural properties are also on well water and have basements that were never fully dry, which adds a moisture source the air conditioner is quietly fighting all summer.",
-      // TODO (kept out of the visible copy): confirm with Tom how far into Haldimand County he is willing to travel and what response window he wants stated, since the county is large and Dunnville and Caledonia are very different distances from Welland.
+      // Confirmed with Tom (Nov 30, 2026): he serves all of Haldimand County.
       "The everyday mechanical failures here are the same ones Tom sees region-wide, and he carries the parts for them: run capacitors first by a wide margin, then contactors, condenser fan motors, and indoor coils frozen solid by a filter left too long. Systems that sat unused through a couple of mild summers also tend to fail on start-up in the first real heatwave, which is why the busiest week of the season is reliably the first hot one. Haldimand County is the furthest part of FixAir's service area from Welland home base, so Tom gives a realistic arrival window on the phone rather than an optimistic one, and he is honest about it.",
     ],
     highlights: [
@@ -935,7 +935,7 @@ const _cityServices = [
     faqs: [
       {
         q: "Do you actually come out to Haldimand County?",
-        a: "Yes. Haldimand is the furthest part of the service area from Welland home base, so Tom gives you a realistic arrival window on the phone rather than an optimistic one, and he will tell you honestly if a job is better handled by someone closer. He would rather be straight with you than book something he cannot reach in time.",
+        a: "Yes, across the whole county, including Dunnville, Caledonia, Cayuga, Hagersville and Jarvis. Haldimand is the furthest part of the service area from Welland home base, so Tom gives you a realistic arrival window on the phone rather than an optimistic one.",
       },
       {
         q: "My upstairs never cools even though the AC runs constantly. Why?",
@@ -960,14 +960,14 @@ const _cityServices = [
     image: "/blog/ac-replacing.jpg",
     metaTitle: "Air Conditioner Installation Haldimand County | FixAir",
     metaDescription:
-      "New central air or ductless AC for homes in Dunnville and nearby Haldimand communities. Sized to your house, installed by Tom himself. Call 905-732-2791.",
+      "New central air or ductless AC across Haldimand County: Dunnville, Caledonia, Cayuga, Hagersville, Jarvis. Installed by Tom himself. Call 905-732-2791.",
     h1: "Air Conditioner Installation in Haldimand County",
     intro:
-      "Air conditioner installation for Haldimand County homes near Niagara, from Dunnville to the Lake Erie shore. Sized to your house and installed by Tom himself.",
+      "Air conditioner installation for homes across Haldimand County, from Dunnville and Cayuga to Caledonia, Hagersville and Jarvis. Sized to your house and installed by Tom himself.",
     glance: [
       { label: "Systems", value: "Central air and ductless mini-splits" },
-      { label: "Areas", value: "Dunnville, Lowbanks, Port Maitland" },
-      { label: "Further in?", value: "Call first to check" },
+      { label: "Areas", value: "All of Haldimand County" },
+      { label: "Including", value: "Dunnville, Caledonia, Cayuga, Hagersville, Jarvis" },
       { label: "Quotes", value: "Free, no pressure" },
       { label: "Google rating", value: "5.0 ★ (29 reviews)" },
     ],
@@ -1010,8 +1010,8 @@ const _cityServices = [
     callHeading: "Planning a new air conditioner?",
     faqs: [
       {
-        q: "Which parts of Haldimand County do you install in?",
-        a: "The communities closest to Niagara, like Dunnville and the shore toward Lowbanks and Port Maitland. Further in? Call 905-732-2791 and Tom will tell you honestly if he can take the job.",
+        q: "Do you install air conditioners everywhere in Haldimand County?",
+        a: "All of Haldimand County, including Dunnville, Caledonia, Cayuga, Hagersville and Jarvis, plus the Lake Erie shore. Call 905-732-2791 to book.",
       },
       {
         q: "Central air or ductless: which is better for my house?",
@@ -1030,16 +1030,16 @@ const _cityServices = [
     service: "Furnace Installation",
     parentService: "furnaces",
     image: "/blog/furnace-replacing.jpg",
-    metaTitle: "Furnace Installation Haldimand County | FixAir",
+    metaTitle: "Furnace Installation Haldimand County and Caledonia | FixAir",
     metaDescription:
-      "New high-efficiency gas furnace for homes in Dunnville and nearby Haldimand communities. Honest sizing and a clean install by Tom. Call 905-732-2791.",
+      "New high-efficiency gas furnace across Haldimand County: Dunnville, Caledonia, Cayuga, Hagersville, Jarvis. Installed by Tom. Call 905-732-2791.",
     h1: "Furnace Installation in Haldimand County",
     intro:
-      "Furnace installation for Haldimand County homes near Niagara, including Dunnville and the lakeshore. High-efficiency gas furnaces, sized properly and installed by Tom himself.",
+      "Furnace installation for homes across Haldimand County, from Dunnville and Cayuga to Caledonia, Hagersville and Jarvis. High-efficiency gas furnaces, sized properly and installed by Tom himself.",
     glance: [
       { label: "Equipment", value: "High-efficiency gas furnaces" },
-      { label: "Areas", value: "Dunnville, Lowbanks, Port Maitland" },
-      { label: "Further in?", value: "Call first to check" },
+      { label: "Areas", value: "All of Haldimand County" },
+      { label: "Including", value: "Dunnville, Caledonia, Cayuga, Hagersville, Jarvis" },
       { label: "Quotes", value: "Free, no pressure" },
       { label: "Google rating", value: "5.0 ★ (29 reviews)" },
     ],
@@ -1080,8 +1080,8 @@ const _cityServices = [
     callHeading: "Thinking about a new furnace?",
     faqs: [
       {
-        q: "Which parts of Haldimand County do you install furnaces in?",
-        a: "The communities closest to Niagara, like Dunnville and the lakeshore toward Lowbanks and Port Maitland. Further in? Call 905-732-2791 and Tom will tell you honestly if he can take the job.",
+        q: "Do you install furnaces everywhere in Haldimand County?",
+        a: "All of Haldimand County, including Dunnville, Caledonia, Cayuga, Hagersville and Jarvis, plus the lakeshore. Call 905-732-2791 to book.",
       },
       {
         q: "Should I repair my old furnace or replace it?",
