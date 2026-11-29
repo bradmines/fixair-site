@@ -1,8 +1,8 @@
 import { useEffect } from 'react'
 
 // Autoplaying background videos are the heaviest thing on the site. Left as
-// preload="auto" the browser eagerly pulls the whole file — including the
-// desktop video on phones and below-the-fold videos that may never be seen —
+// preload="auto" the browser eagerly pulls the whole file - including the
+// desktop video on phones and below-the-fold videos that may never be seen -
 // which competes with the render-critical assets and wrecks mobile LCP.
 //
 // This gates loading on visibility: sources stay at preload="none" until the
@@ -22,7 +22,7 @@ export default function useLazyVideo(refs, { rootMargin = '200px' } = {}) {
         return
       }
       const p = el.play()
-      // Autoplay can still be refused (low power mode, data saver) — the
+      // Autoplay can still be refused (low power mode, data saver) - the
       // poster stays up, which is a fine fallback.
       if (p && typeof p.catch === 'function') p.catch(() => {})
     }
@@ -35,7 +35,7 @@ export default function useLazyVideo(refs, { rootMargin = '200px' } = {}) {
 
     // Wait for load, then idle, before observing at all. The hero video sits
     // above the fold, so intersection fires immediately and its fetch competes
-    // with the render-critical assets — which is why preload="none" alone did
+    // with the render-critical assets - which is why preload="none" alone did
     // not protect LCP. The poster is already painted by then, so deferring the
     // video costs nothing visually and takes it off the critical path.
     let cancelled = false

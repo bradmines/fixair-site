@@ -1,4 +1,4 @@
-// Blog articles — one per service type. Used by BlogPage (index) and BlogPostPage.
+// Blog articles - one per service type. Used by BlogPage (index) and BlogPostPage.
 const _blogPosts = [
   {
     slug: "furnace-blowing-cold-air",
@@ -302,21 +302,26 @@ const _blogPosts = [
   {
     slug: "hvac-service-st-catharines",
     contextLinks: [
-      { text: "St. Catharines", href: "/service-areas/st-catharines/" },
+      // Retargeted Nov 2026: this post was ranking (badly, ~pos 58) for the
+      // same commercial terms as /service-areas/st-catharines/ and its furnace
+      // and AC repair pages. It now targets the informational checklist intent
+      // and hands commercial intent to the city pages via the links below.
+      { text: "furnace repair in St. Catharines", href: "/service-areas/st-catharines/furnace-repair/" },
+      { text: "every HVAC service in St. Catharines", href: "/service-areas/st-catharines/" },
       { text: "Ductless systems", href: "/services/ductless-systems/" },
-      { text: "furnace", href: "/service-areas/st-catharines/furnace-repair/" },
     ],
-    title: "Furnace and AC Service in St. Catharines: What Older Homes Need Before Winter",
-    metaTitle: "Heating & Cooling Older St. Catharines Homes | FixAir",
+    title: "Pre-Winter Heating Checklist for Older St. Catharines Homes",
+    metaTitle: "Pre-Winter Heating Checklist: Older St. Catharines Homes",
     metaDescription:
-      "What century homes, post-war houses and no-duct properties in St. Catharines need before the first cold snap. Call Tom: 905-732-2791.",
+      "A homeowner checklist for century, post-war and no-duct houses in St. Catharines: what to check yourself before the first cold snap.",
     serviceSlug: "furnaces",
     serviceName: "Furnaces",
     image: "/blog/hvac-st-catharines.jpg",
     date: "2026-08-18",
+    updated: "2026-11-30",
     readTime: "6 min read",
     excerpt:
-      "St. Catharines has everything from century homes in Port Dalhousie to newer builds near Brock, and each one needs something different from its heating system. Here's what to sort out before the cold arrives.",
+      "A do-it-yourself checklist for older St. Catharines houses, from century homes in Port Dalhousie to post-war Merritton: what to check before the cold arrives, and which warning signs mean you should stop and call.",
     body: [
       {
         type: "p",
@@ -325,6 +330,10 @@ const _blogPosts = [
       {
         type: "p",
         text: "St. Catharines is a bigger and older city than most of Niagara, and that shows up in the HVAC work. What your home needs depends a lot on when it was built and what's already in the basement.",
+      },
+      {
+        type: "p",
+        text: "This is a checklist you can work through yourself. If your heat has already stopped, skip ahead and see furnace repair in St. Catharines, or browse every HVAC service in St. Catharines.",
       },
       {
         type: "h2",

@@ -126,7 +126,7 @@ export default function Testimonials() {
           </div>
         </div>
 
-        {/* Review marquee — pauses on hover; falls back to a static grid
+        {/* Review marquee - pauses on hover; falls back to a static grid
             when the visitor prefers reduced motion */}
         <div className="marquee relative overflow-hidden">
           <div className="flex w-max gap-5 motion-reduce:block motion-reduce:w-full">

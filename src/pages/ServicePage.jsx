@@ -27,7 +27,7 @@ export default function ServicePage({ service }) {
         <section className="relative bg-brand-blue overflow-hidden">
           {/* Background image + gradient wash */}
           {/* Gradient wash. (A /hero-bg.jpg texture used to sit under this at
-              20% opacity, but the file doesn't exist — it was a 404 on every
+              20% opacity, but the file doesn't exist - it was a 404 on every
               service and location page.) */}
           <div className="absolute inset-0">
             <div className="absolute inset-0 bg-gradient-to-br from-brand-blue via-brand-blue/95 to-brand-blue-mid/80" />

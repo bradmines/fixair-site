@@ -26,14 +26,14 @@ export const BUSINESS = {
     'https://www.google.com/maps?cid=5694114875537800924',
   ],
   // Welland city centroid. FixAir is a service-area business with no public
-  // storefront, so this is deliberately the city rather than a street address —
+  // storefront, so this is deliberately the city rather than a street address -
   // it matches the Google Business Profile, which is also city-level.
   // TODO: confirm against the coordinates Google shows on the GBP listing.
   geo: { latitude: 42.9925, longitude: -79.2483 },
   // Radius in metres from the Welland base. 50 km reaches every city FixAir
   // actually serves (St. Catharines ~25 km, Niagara Falls ~25 km, Dunnville
   // ~35 km, Caledonia ~50 km) and stops short of the Ontario towns we were
-  // being surfaced for — Campbellville and Lowville sit ~65-75 km out, and
+  // being surfaced for - Campbellville and Lowville sit ~65-75 km out, and
   // Alliston, Stayner, Inverary, Rockland, Casselman and Noelville are far
   // beyond that. A radius is a containment signal, not just a claim.
   serviceRadiusMetres: 50000,

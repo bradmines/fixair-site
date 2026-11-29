@@ -20,7 +20,7 @@ export default function HomeComfort() {
   const desktopRef = useRef(null)
   const mobileRef = useRef(null)
 
-  // Both sit below the fold — don't spend the visitor's bandwidth on them
+  // Both sit below the fold - don't spend the visitor's bandwidth on them
   // until they're actually scrolled to.
   // Tight margin: these are decorative and well below the fold, so they must
   // not compete with the hero for bandwidth.
@@ -86,7 +86,7 @@ export default function HomeComfort() {
         />
       </div>
 
-      {/* Text content — right half on desktop, full-width on mobile */}
+      {/* Text content - right half on desktop, full-width on mobile */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-28">
         <div className="lg:grid lg:grid-cols-2">
           <div className="lg:pr-10">

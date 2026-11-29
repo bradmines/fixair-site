@@ -9,7 +9,7 @@ import { generalFaqs, allFaqs } from './data/faqs'
 import { blogPosts } from './data/blog'
 
 // Builds the per-page <head> markup (title, meta, OG/Twitter, canonical,
-// JSON-LD) that prerender.js injects into each page. Server/build-time only —
+// JSON-LD) that prerender.js injects into each page. Server/build-time only -
 // not imported by the client bundle.
 
 const OG_IMAGE = BUSINESS.image
@@ -58,6 +58,9 @@ function breadcrumb(items) {
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    // Search Console lists every BreadcrumbList as "Unnamed item" when the
+    // list itself has no name. Naming it after the current page fixes that.
+    name: `Breadcrumbs: ${items[items.length - 1].name}`,
     itemListElement: items.map((it, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -102,7 +105,7 @@ function homeBusinessSchema() {
     address: BUSINESS.address,
     priceRange: BUSINESS.priceRange,
     // Points at the Google Business Profile listing. Only the homepage carries
-    // this — it's the canonical business record; subpages use the compact
+    // this - it's the canonical business record; subpages use the compact
     // PROVIDER reference and stay lean.
     hasMap: BUSINESS.gbpUrl,
     // Where the business physically sits, so Google can place it rather than
@@ -126,7 +129,7 @@ function homeBusinessSchema() {
     ],
     // The 24/7 emergency line is a separate offering from the regular office
     // hours above. Modelling it as an availableService with its own
-    // hoursAvailable keeps both claims true — marking the whole business as
+    // hoursAvailable keeps both claims true - marking the whole business as
     // open 24/7 would misrepresent normal booking hours.
     availableService: {
       '@type': 'Service',
@@ -150,8 +153,8 @@ function homeBusinessSchema() {
       },
     },
     sameAs: BUSINESS.sameAs,
-    // No aggregateRating or review here by design. Self-serving review markup —
-    // a business rating itself on its own site — is against Google's structured
+    // No aggregateRating or review here by design. Self-serving review markup -
+    // a business rating itself on its own site - is against Google's structured
     // data policy for LocalBusiness and risks a manual action, and we have no
     // independently verified rating to publish. Reviews stay as visible page
     // content; the Google rating lives on the GBP listing linked via hasMap.
@@ -410,7 +413,7 @@ function headForBlogPost(route) {
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
     datePublished: p.date,
     // Posts carry an optional `updated` date; without one the publish date is
-    // the honest answer. Never stamp "today" here — a dateModified that moves
+    // the honest answer. Never stamp "today" here - a dateModified that moves
     // on every deploy is a false freshness signal.
     dateModified: p.updated || p.date,
     author: {

@@ -8,7 +8,7 @@ export default function Footer() {
 
   // City + service pages grouped by city. These are the deepest pages on the
   // site and were previously reachable only from their parent city page and
-  // their parent service page — three inbound links each, none of them
+  // their parent service page - three inbound links each, none of them
   // sitewide. Linking them from the footer is what takes them off the
   // "Discovered - currently not indexed" pile: a page Google only finds two
   // clicks in, from two places, reads as low priority no matter how good it is.
@@ -109,12 +109,12 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Local service pages — every city+service page, linked sitewide */}
+      {/* Local service pages - every city+service page, linked sitewide */}
       {cityGroups.length > 0 && (
         <div className="border-t border-white/10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
             <h4 className="font-bold text-white uppercase text-xs tracking-widest mb-5">
-              Furnace &amp; AC Repair by City
+              Furnace &amp; AC Repair and Installation by City
             </h4>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-6 gap-y-5">
               {cityGroups.map(g => (

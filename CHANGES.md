@@ -1,4 +1,4 @@
-# FixAir — indexation & conversion work
+# FixAir - indexation & conversion work
 
 Branch `seo/index-recovery`, deployed to **https://fixair-site-staging.up.railway.app**.
 Production is untouched: `origin/main` is still at `43af9ee`.
@@ -24,14 +24,14 @@ The real 5xx is the legacy host:
 
 | URL | Result |
 |---|---|
-| `http://fixairheatandcool.ca/` | **530 — Cloudflare error 1016 (Origin DNS error)** |
+| `http://fixairheatandcool.ca/` | **530 - Cloudflare error 1016 (Origin DNS error)** |
 | `http://www.fixairheatandcool.ca/` | 301 → https://www ✅ |
 | `https://fixairheatandcool.ca/` | 301 → https://www ✅ |
 | `https://www.fixairheatandcool.ca/` | 200 ✅ |
 
 **RESOLVED** in the Cloudflare dashboard after this document was first written.
 Root cause was not a stale Railway hostname but a **TLD typo**: the apex CNAME
-pointed at `www.fixairheatandcool.com` — `.com`, not `.ca` — which does not
+pointed at `www.fixairheatandcool.com` - `.com`, not `.ca` - which does not
 resolve, hence 1016. Fixed by pointing the apex at `x8ab3562.up.railway.app`
 (proxied, identical to `www`), enabling **Always Use HTTPS**, and rewriting the
 apex redirect rule to match on `http.host` rather than a scheme-locked URI
@@ -41,7 +41,7 @@ That rule change fixed a second bug nobody was looking for: the old wildcard
 **dropped query strings**, so every campaign/UTM link hitting the apex lost its
 parameters.
 
-Verified after the change — all four variants resolve in exactly one hop, with
+Verified after the change - all four variants resolve in exactly one hop, with
 path and query string preserved:
 
 | URL | Before | After |
@@ -54,17 +54,17 @@ path and query string preserved:
 Note: the apex CNAME now points at Railway directly, so if the redirect rule is
 ever disabled the apex would serve the site rather than fail. `server.js` has
 always redirected non-canonical hosts at the origin, so the fallback is a second
-hop rather than duplicate content — but do not rely on it.
+hop rather than duplicate content - but do not rely on it.
 
 **2. The 12 city+service pages were not orphaned in the way assumed.**
 They had 3 inbound links each. But they were the only page type with **zero
-sitewide links** — every other page type had 46. The pages genuinely starving
+sitewide links** - every other page type had 46. The pages genuinely starving
 were the blog posts, on 1–2 links each.
 
 **3. The city+service pages were never templated.**
 3-gram Jaccard similarity across the 12 peaked at **0.030**; a template scores
 above 0.30. The copy was genuinely per-city. The problem was that it was
-**thin** — 271–326 words of body prose. So they were expanded, not rewritten.
+**thin** - 271–326 words of body prose. So they were expanded, not rewritten.
 
 ---
 
@@ -96,7 +96,7 @@ Root cause of the blog starvation was a real bug: `BlogPostPage` selected
 "More Articles" with `slice(0, 3)`, so posts 1–3 collected every sibling link
 on the site and posts 4–17 collected none.
 
-## Lighthouse — mobile homepage
+## Lighthouse - mobile homepage
 
 Both columns are production. **After** is the median of 5 runs, with the range
 shown: LCP on this page is genuinely noisy because a 1.6 MB autoplaying hero
@@ -116,14 +116,14 @@ baseline was a single run and carries the same caveat.
 | Cumulative layout shift | 0 | 0 |
 | Page weight | 3,216 KB | 2,453 KB |
 
-Speed Index and TBT are the unambiguous wins — 12.6 s to 2.4 s, and 880 ms to
+Speed Index and TBT are the unambiguous wins - 12.6 s to 2.4 s, and 880 ms to
 zero. Those came from deferring the video off the critical path and cutting
 783 KB of oversized images.
 
 **LCP is still 4.7 s, which is above Google's 2.5 s "good" threshold.** The
 remaining cost is the hero video itself: 1.6 MB on mobile, which competes for
 bandwidth even though it is now deferred. Getting LCP into the good band means
-addressing the video — a smaller/shorter encode, a still image on mobile, or
+addressing the video - a smaller/shorter encode, a still image on mobile, or
 dropping it below the fold. That is a design decision, not a technical one, so
 it is left open rather than assumed.
 
@@ -141,7 +141,7 @@ already correct and was left alone.
 
 ### 2. Internal linking
 - All 14 city+service pages linked **sitewide from the footer**, grouped by city.
-- Each city+service page cross-links **the same service in neighbouring cities** —
+- Each city+service page cross-links **the same service in neighbouring cities** -
   the missing link that left the pages in isolated per-city clusters.
 - Sibling-article selection now **rotates cyclically** instead of `slice(0, 3)`.
 - Related-article padding rotates by a deterministic per-key offset.
@@ -159,13 +159,13 @@ Niagara Falls; brick thermal mass misread as a failing AC in Port Colborne;
 tight new builds with unchanged latent load in Fonthill; propane vapour
 pressure mimicking a failed gas valve in Wainfleet.
 
-Peak cross-page similarity after expansion: **0.062** — still far below the
+Peak cross-page similarity after expansion: **0.062** - still far below the
 templating threshold. **No reviews, testimonials, job counts, certifications,
 awards or customer names were invented.**
 
 ### 4. Titles and descriptions
-Titles now lead with the phrasing people actually search — "Air Conditioner
-Repair Welland", not "AC Repair in Welland" — carry a reason to click, and fit
+Titles now lead with the phrasing people actually search - "Air Conditioner
+Repair Welland", not "AC Repair in Welland" - carry a reason to click, and fit
 under 60 characters.
 
 | Before | After |
@@ -187,7 +187,7 @@ and the schema.
 Coordinates for the Welland base plus a **50 km GeoCircle** `areaServed`
 alongside the existing named region. 50 km reaches every city actually served
 (St. Catharines ~25 km, Niagara Falls ~25 km, Dunnville ~35 km, Caledonia
-~50 km) and stops short of the towns we were wrongly surfaced for —
+~50 km) and stops short of the towns we were wrongly surfaced for -
 Campbellville and Lowville sit ~65–75 km out; Alliston, Stayner, Inverary,
 Rockland, Casselman and Noelville far beyond.
 
@@ -197,7 +197,7 @@ were needed. No pages or copy were added for towns we do not serve.
 > Honest caveat: I do not expect this to fix the junk impressions on its own.
 > `areaServed` is a weak relevance input and Google largely ignores it for local
 > ranking. Those impressions are more likely a symptom of thin pages and low
-> authority producing loose matches — which sections 2 and 3 address directly.
+> authority producing loose matches - which sections 2 and 3 address directly.
 > Expect them to fade as relevance improves, not because of this schema.
 
 ### 6. Schema
@@ -207,7 +207,7 @@ were needed. No pages or copy were added for towns we do not serve.
 - `sameAs` (Facebook, Instagram, Google Maps) and `openingHours` were already
   present and correct.
 - **Removed `aggregateRating` (5.0 / 28) and six `Review` objects** from the
-  homepage — see below.
+  homepage - see below.
 - Verified **all 130 FAQPage entries across the site render as visible text** on
   their own page. No invisible FAQ markup.
 
@@ -221,7 +221,7 @@ kept serving the originals (`cf-cache-status: HIT`, 266 KB where the file was
 3 KB) until the cache was purged by hand.
 
 Each public asset is now renamed to `name.<content-hash>.ext` with every
-reference rewritten — including the absolute `https://www.fixairheatandcool.ca`
+reference rewritten - including the absolute `https://www.fixairheatandcool.ca`
 URLs in `og:image` and JSON-LD. The script then re-scans the output and exits
 non-zero if any reference still points at an unhashed path, so a missed rewrite
 fails the build rather than shipping a 404. `robots.txt`, `sitemap.xml` and
@@ -259,7 +259,7 @@ Phone number is selectable text everywhere and appears in no image.
 
 ### Resolved
 
-**The Cloudflare 530 is fixed** — see the top of this document. This was the
+**The Cloudflare 530 is fixed** - see the top of this document. This was the
 highest-value item in the engagement: the URL Google ranked at position 5.0 was
 serving a 5xx while the canonical sat at 48.3.
 
@@ -272,9 +272,9 @@ Still present as **visible copy**, which I did not touch:
 - The six named testimonials in `Testimonials.jsx`
 
 If the live Google profile supports 5.0 / 28, these are fine as-is. If not, they
-should change — same reasoning that removed the schema.
+should change - same reasoning that removed the schema.
 
-### Facts I could not verify — marked `TODO` in code
+### Facts I could not verify - marked `TODO` in code
 
 `grep -rn TODO src/`
 
@@ -290,7 +290,7 @@ should change — same reasoning that removed the schema.
 
 **Street names** used in the new copy (Niagara St, Lincoln St, Ontario St,
 St. Paul St, Portage Rd, Drummond Rd, Rice Rd, West St, Sugarloaf St, Ormond St,
-Front St) are real arterials, but **Tom should skim them** — he will spot
+Front St) are real arterials, but **Tom should skim them** - he will spot
 instantly if any reference does not match how locals describe an area.
 
 ### Not done

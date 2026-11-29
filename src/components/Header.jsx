@@ -31,7 +31,7 @@ export default function Header() {
     >
       <div className="px-4 sm:px-10 lg:px-16">
         <div className="flex items-center justify-between h-16 md:h-20">
-          {/* Logo — white version over hero video, original on white header */}
+          {/* Logo - white version over hero video, original on white header */}
           <a href="/" className="flex-shrink-0">
             {!scrolled ? (
               <img
@@ -65,7 +65,7 @@ export default function Header() {
 
           {/* CTA phone + socials */}
           <div className="flex items-center gap-2">
-            {/* Social icons — desktop only */}
+            {/* Social icons - desktop only */}
             <a
               href="https://www.facebook.com/fixairheatandcool"
               target="_blank"

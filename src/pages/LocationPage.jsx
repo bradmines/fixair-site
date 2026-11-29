@@ -7,7 +7,7 @@ import FAQ from '../components/FAQ'
 import Breadcrumbs from '../components/Breadcrumbs'
 import RelatedArticles, { articlesForLocation } from '../components/RelatedArticles'
 import { services } from '../data/services'
-import { cityServicesForCity } from '../data/cityServices'
+import { cityServices, cityServicesForCity } from '../data/cityServices'
 import { PHONE, PHONE_HREF } from '../constants'
 
 const TRUST = ['Licensed & Insured', '25+ Years Experience', '5.0★ on Google', 'Residential Only']
@@ -15,7 +15,15 @@ const TRUST = ['Licensed & Insured', '25+ Years Experience', '5.0★ on Google',
 export default function LocationPage({ location }) {
   // Deep-link the high-intent city+service pages for this city, so they get
   // real internal links rather than existing only in the sitemap.
-  const cityPages = cityServicesForCity(location.slug)
+  const cityPages = [
+    ...cityServicesForCity(location.slug),
+    // Optional explicit links to city+service pages that live under another
+    // city slug but cover this area too (Pelham links the Fonthill and Pelham
+    // furnace and AC pages instead of duplicating them).
+    ...(location.relatedCityPages || [])
+      .map(r => cityServices.find(cs => cs.citySlug === r.citySlug && cs.slug === r.slug))
+      .filter(Boolean),
+  ]
 
   return (
     <>
@@ -24,7 +32,7 @@ export default function LocationPage({ location }) {
         {/* ── Hero ─────────────────────────────────────────────── */}
         <section className="relative bg-brand-blue overflow-hidden">
           {/* Gradient wash. (A /hero-bg.jpg texture used to sit under this at
-              20% opacity, but the file doesn't exist — it was a 404 on every
+              20% opacity, but the file doesn't exist - it was a 404 on every
               service and location page.) */}
           <div className="absolute inset-0">
             <div className="absolute inset-0 bg-gradient-to-br from-brand-blue via-brand-blue/95 to-brand-blue-mid/80" />
@@ -89,7 +97,7 @@ export default function LocationPage({ location }) {
                     { label: 'Call Tom directly', value: PHONE, href: PHONE_HREF },
                     { label: 'Hours', value: 'Mon–Fri 8–5 · 24/7 emergency' },
                     { label: 'Service area', value: 'Niagara & surrounding areas' },
-                    { label: 'Google rating', value: '5.0 ★ · 28 reviews' },
+                    { label: 'Google rating', value: '5.0 ★ · 29 reviews' },
                   ].map(row => (
                     <div key={row.label} className="flex items-center justify-between gap-4 border-b border-white/10 pb-4 last:border-0 last:pb-0">
                       <dt className="text-sm text-blue-200">{row.label}</dt>
@@ -154,12 +162,12 @@ export default function LocationPage({ location }) {
                 <div className="grid sm:grid-cols-2 gap-4">
                   {cityPages.map(cs => (
                     <a
-                      key={cs.slug}
+                      key={`${cs.citySlug}-${cs.slug}`}
                       href={`/service-areas/${cs.citySlug}/${cs.slug}/`}
                       className="group bg-gray-50 border border-gray-100 rounded-2xl px-5 py-4 hover:border-brand-orange/40 hover:bg-white transition-all"
                     >
                       <div className="font-bold text-brand-blue group-hover:text-brand-orange transition-colors">
-                        {cs.service} in {location.name} →
+                        {cs.citySlug === location.slug ? `${cs.service} in ${location.name}` : cs.h1} →
                       </div>
                       <p className="mt-1 text-sm text-gray-500 leading-relaxed line-clamp-2">
                         {cs.intro}

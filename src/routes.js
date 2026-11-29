@@ -33,7 +33,7 @@ function normalize(pathname) {
 }
 
 // Resolve a pathname to a route. Unknown paths resolve to a 404 route so the
-// server (prerender) and client (hydration) render the same thing — avoiding a
+// server (prerender) and client (hydration) render the same thing - avoiding a
 // hydration mismatch. The `routes` array is unchanged, so 404 stays out of the
 // sitemap; prerender writes dist/404.html separately.
 export function matchRoute(pathname) {

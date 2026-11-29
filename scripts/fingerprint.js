@@ -4,7 +4,7 @@
 // Vite fingerprints everything it bundles into /assets/, so those files can be
 // cached forever and can never go stale. Files in public/ keep their original
 // names, so replacing one in place leaves every CDN and browser serving the old
-// bytes until the cache header expires — a week, in our case. That is exactly
+// bytes until the cache header expires - a week, in our case. That is exactly
 // what happened when the oversized images were resized: Cloudflare kept serving
 // the old ones (cf-cache-status: HIT) until the cache was purged by hand.
 //
@@ -81,7 +81,7 @@ const ordered = [...rewrites.entries()].sort((a, b) => b[0].length - a[0].length
 
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
-// A reference is only rewritten when the path is delimited — preceded by a
+// A reference is only rewritten when the path is delimited - preceded by a
 // quote, parenthesis, whitespace, = or the site origin, and followed by a
 // quote, parenthesis, whitespace, > or end. Prevents matching a path that
 // happens to be a substring of a longer one.

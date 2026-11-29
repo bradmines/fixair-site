@@ -94,7 +94,7 @@ app.use((req, res, next) => {
 const YEAR = 60 * 60 * 24 * 365
 const WEEK = 60 * 60 * 24 * 7
 
-// name.<8 hex>.ext — the shape scripts/fingerprint.js produces at build time.
+// name.<8 hex>.ext - the shape scripts/fingerprint.js produces at build time.
 const FINGERPRINTED = /\.[0-9a-f]{8}\.[a-z0-9]+$/i
 
 app.use(
@@ -108,7 +108,7 @@ app.use(
         res.setHeader('Cache-Control', 'no-cache')
       } else if (path.endsWith('sitemap.xml') || path.endsWith('robots.txt')) {
         // Crawler control files. These must not sit in an intermediary cache
-        // for a week — sitemap.xml is exactly what Google re-fetches to find
+        // for a week - sitemap.xml is exactly what Google re-fetches to find
         // newly published pages, so a stale copy delays indexing.
         res.setHeader('Cache-Control', 'public, max-age=3600, must-revalidate')
       } else if (path.includes('/assets/') || FINGERPRINTED.test(path)) {
@@ -118,7 +118,7 @@ app.use(
         // asset produces a different URL, which misses cache automatically.
         res.setHeader('Cache-Control', `public, max-age=${YEAR}, immutable`)
       } else {
-        // Anything still on a stable name. Cache, but allow revalidation —
+        // Anything still on a stable name. Cache, but allow revalidation -
         // replacing one of these in place otherwise serves stale bytes for the
         // full TTL, at the CDN as well as in the browser.
         res.setHeader('Cache-Control', `public, max-age=${WEEK}`)

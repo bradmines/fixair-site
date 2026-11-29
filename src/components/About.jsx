@@ -26,7 +26,7 @@ export default function About() {
             <div className="text-sm text-blue-200 mt-0.5 font-medium">Owner &amp; Lead Technician · 25+ Years</div>
           </div>
 
-          {/* Floating pull quote — desktop only */}
+          {/* Floating pull quote - desktop only */}
           <div className="absolute top-8 right-0 lg:-right-6 z-20 hidden lg:block w-52 bg-white/10 backdrop-blur-sm rounded-l-2xl lg:rounded-2xl border border-white/20 p-4">
             <div className="text-brand-orange text-3xl font-serif leading-none">"</div>
             <p className="text-xs text-blue-100/80 leading-relaxed italic mt-1">

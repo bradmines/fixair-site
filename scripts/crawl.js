@@ -33,7 +33,7 @@ function textBetween(html, re) {
 }
 
 // Strip script/style/head, then tags, and count whitespace-delimited words in
-// the visible body. Approximate by design — it only needs to separate a thin
+// the visible body. Approximate by design - it only needs to separate a thin
 // page from a substantial one.
 function wordCount(html) {
   const body = html

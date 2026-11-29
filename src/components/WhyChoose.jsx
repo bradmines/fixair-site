@@ -96,7 +96,7 @@ export default function WhyChoose() {
           ))}
         </div>
 
-        {/* CTA strip — hidden on mobile; the sticky call bar handles this */}
+        {/* CTA strip - hidden on mobile; the sticky call bar handles this */}
         <div className="mt-14 text-center hidden sm:block">
           <a href={PHONE_HREF} className="btn-primary text-base px-10 py-4 shadow-xl shadow-brand-orange/30">
             <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">

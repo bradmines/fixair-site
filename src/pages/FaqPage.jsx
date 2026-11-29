@@ -13,7 +13,7 @@ import { PHONE, PHONE_HREF } from '../constants'
 const slugify = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 const totalQuestions = faqGroups.reduce((n, g) => n + g.faqs.length, 0)
 
-// Sticky category rail with scroll-spy — highlights the group you're reading.
+// Sticky category rail with scroll-spy - highlights the group you're reading.
 function CategoryNav({ groups, activeId }) {
   return (
     <nav aria-label="FAQ categories" className="space-y-1">

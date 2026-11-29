@@ -131,7 +131,7 @@ export default function BlogPostPage({ post }) {
         <section className="bg-white pt-10 pb-14 md:pt-14 md:pb-20">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
-            {/* Header image — contained, no bleed */}
+            {/* Header image - contained, no bleed */}
             <div className="overflow-hidden rounded-2xl shadow-sm mb-10 md:mb-14">
               <img
                 src={post.image}
