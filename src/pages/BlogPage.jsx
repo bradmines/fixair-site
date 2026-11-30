@@ -53,7 +53,7 @@ export default function BlogPage() {
                 <div className="overflow-hidden bg-gray-50 flex items-center justify-center">
                   <img
                     src={featured.image}
-                    alt={featured.title}
+                    alt={featured.imageAlt || featured.title}
                     width={1280}
                     height={720}
                     className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
@@ -95,7 +95,7 @@ export default function BlogPage() {
                   <div className="overflow-hidden">
                     <img
                       src={post.image}
-                      alt={post.title}
+                      alt={post.imageAlt || post.title}
                       width={1280}
                       height={720}
                       className="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-500"

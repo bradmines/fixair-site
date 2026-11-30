@@ -55,7 +55,7 @@ export default function RelatedArticles({ posts, heading, sub }) {
               <div className="overflow-hidden h-44">
                 <img
                   src={p.image}
-                  alt={p.title}
+                  alt={p.imageAlt || p.title}
                   width={1280}
                   height={720}
                   className="w-full h-full object-cover block group-hover:scale-105 transition-transform"

@@ -13,7 +13,8 @@ const _blogPosts = [
       "No heat at 2 AM? How to tell a real furnace emergency from one that can wait until morning in Niagara. 24/7 emergency line: call Tom at 905-732-2791.",
     serviceSlug: "emergency-repair",
     serviceName: "Emergency Repair",
-    image: "/blog/furnace-wont-start.jpg",
+    image: "/blog/24-hour-furnace-repair-niagara.jpg",
+    imageAlt: "A snow-covered brick house in a Niagara neighbourhood at night, with warm light in the windows",
     date: "2026-11-30",
     readTime: "5 min read",
     excerpt:

@@ -135,7 +135,7 @@ export default function BlogPostPage({ post }) {
             <div className="overflow-hidden rounded-2xl shadow-sm mb-10 md:mb-14">
               <img
                 src={post.image}
-                alt={post.title}
+                alt={post.imageAlt || post.title}
                 width={1280}
                 height={720}
                 className="w-full"

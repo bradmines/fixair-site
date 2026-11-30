@@ -449,7 +449,7 @@ function headForBlogPost(route) {
       `<meta name="description" content="${esc(description)}" />`,
       `<meta name="robots" content="index, follow" />`,
       `<link rel="canonical" href="${esc(canonical)}" />`,
-      ...ogAndTwitter({ title, description, canonical, image: BUSINESS.url + p.image, imageAlt: p.title, type: 'article' }),
+      ...ogAndTwitter({ title, description, canonical, image: BUSINESS.url + p.image, imageAlt: p.imageAlt || p.title, type: 'article' }),
       jsonLd(articleSchema),
       jsonLd(crumbs),
     ],
