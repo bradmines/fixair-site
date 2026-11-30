@@ -1,6 +1,142 @@
 // Blog articles - one per service type. Used by BlogPage (index) and BlogPostPage.
 const _blogPosts = [
   {
+    slug: "24-hour-furnace-repair-niagara",
+    contextLinks: [
+      { text: "24 hour furnace repair", href: "/services/emergency-repair/" },
+      { text: "furnace repair in Welland", href: "/service-areas/welland/furnace-repair/" },
+      { text: "furnace won't turn on", href: "/blog/furnace-wont-turn-on/" },
+    ],
+    title: "24 Hour Furnace Repair in Niagara: What Counts as an Emergency",
+    metaTitle: "24 Hour Furnace Repair Niagara | Emergency Guide | FixAir",
+    metaDescription:
+      "No heat at 2 AM? How to tell a real furnace emergency from one that can wait until morning in Niagara. 24/7 emergency line: call Tom at 905-732-2791.",
+    serviceSlug: "emergency-repair",
+    serviceName: "Emergency Repair",
+    image: "/blog/furnace-wont-start.jpg",
+    date: "2026-11-30",
+    readTime: "5 min read",
+    excerpt:
+      "The furnace quits on a cold Niagara night. Some situations need a call right now, some need you out of the house first, and some can safely wait for daylight. Here is how to tell which is which.",
+    body: [
+      {
+        type: "p",
+        text: "Furnaces have a habit of quitting at the worst possible moment: the first hard frost, a Sunday night, the week your in-laws are visiting. When that happens, the question is simple. Do you need 24 hour furnace repair right now, or can it wait until morning? FixAir offers 24/7 emergency service across Niagara, and Tom would rather you call than sit in a cold house guessing. But knowing which situation you are in helps you act quickly and safely.",
+      },
+      {
+        type: "h2",
+        text: "Gas Smell or CO Alarm: Leave First, Then Call",
+      },
+      {
+        type: "p",
+        text: "Two situations come before any furnace repair, emergency or otherwise. If you smell gas (that rotten egg smell), do not flip light switches, unplug things or try to restart the furnace. Get everyone out of the house, then call your gas utility's emergency line or 911 from outside. If your carbon monoxide alarm goes off, especially if anyone feels headachy, dizzy or sick, get everyone outside into fresh air and call 911.",
+      },
+      {
+        type: "p",
+        text: "Once the gas utility or fire department has made the house safe, that is when you call Tom. They deal with the immediate danger. The repair to the furnace, venting or gas connection comes after.",
+      },
+      {
+        type: "h2",
+        text: "When Emergency Furnace Repair Makes Sense",
+      },
+      {
+        type: "p",
+        text: "These are the calls that should not wait until Monday:",
+      },
+      {
+        type: "list",
+        items: [
+          "No heat at all and the overnight temperature is near or below freezing.",
+          "Someone in the home is elderly, very young, unwell or has a health condition made worse by the cold.",
+          "The house is dropping fast and you have pipes in exterior walls, a crawlspace or an unheated garage that could freeze.",
+          "The furnace is making loud banging, grinding or screeching noises, or you see scorch marks or smell burning that does not go away after the first few minutes of the season.",
+          "The furnace keeps tripping its breaker, or it lights and shuts off over and over without ever heating the house.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Frozen pipes are the hidden cost of waiting. Many older homes in Welland, Port Colborne and Niagara Falls have plumbing in outside walls or crawlspaces, and wind coming off Lake Erie or Lake Ontario can push those spaces below freezing quickly. A burst pipe is a much bigger and messier problem than a no-heat call.",
+      },
+      {
+        type: "h2",
+        text: "Problems That Can Usually Wait Until Morning",
+      },
+      {
+        type: "p",
+        text: "Not every furnace complaint is an emergency. If the house is still holding a reasonable temperature and nobody is at risk, these can usually be booked for regular hours:",
+      },
+      {
+        type: "list",
+        items: [
+          "The furnace runs, but one or two rooms are cooler than the rest.",
+          "A new, steady hum or rattle, with no burning smell and normal heat.",
+          "The furnace short cycles a bit more than usual but the house stays warm.",
+          "You are due for a filter change or a tune-up and want it looked at before the deep cold arrives.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are not sure which list you are on, call anyway. Tom can talk you through it on the phone, and sometimes the answer is that it can safely wait.",
+      },
+      {
+        type: "h2",
+        text: "Quick Checks Before You Call for 24 Hour Furnace Repair",
+      },
+      {
+        type: "p",
+        text: "A surprising number of night time no-heat calls turn out to be something simple. If there is no gas smell and no CO alarm, it is worth a few minutes on these first:",
+      },
+      {
+        type: "list",
+        items: [
+          "Thermostat: is it set to HEAT, set a few degrees above room temperature, and does the display have power? Dead batteries are a classic.",
+          "Breaker and furnace switch: check the panel for a tripped breaker, and make sure the light-switch style service switch near the furnace is on.",
+          "Furnace door: the blower door has a safety switch. If the panel is not seated properly, the furnace will not run.",
+          "Filter: a badly clogged filter can make the furnace overheat and shut itself down.",
+          "Vent pipes outside: on high-efficiency furnaces, snow or ice blocking the white plastic intake and exhaust pipes on the side of the house will stop the furnace. Clear them gently by hand.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you have checked these and your furnace won't turn on, our guide to why a furnace won't turn on goes through the next steps in more detail. If it still is not running, it is time to call.",
+      },
+      {
+        type: "h2",
+        text: "What to Tell Tom When You Call",
+      },
+      {
+        type: "p",
+        text: "A few details on the phone make an emergency visit faster and help Tom bring the right parts:",
+      },
+      {
+        type: "list",
+        items: [
+          "What the furnace is doing: completely silent, clicking, running but blowing cold, or starting and stopping.",
+          "Any flashing light on the control board (you can often see it through a small window in the lower door) and how it blinks.",
+          "The make of the furnace and roughly how old it is, if you know.",
+          "Whether you have checked the thermostat, breaker, filter and outside vents.",
+          "Your address and who will be home.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Emergency Furnace Repair Across Niagara",
+      },
+      {
+        type: "p",
+        text: "FixAir is based in Welland and works on residential furnaces across the region, including furnace repair in Welland, St. Catharines, Thorold, Fonthill and Pelham, Port Colborne, Niagara Falls, Niagara-on-the-Lake and Haldimand County. Tom is a residential HVAC technician with 25+ years of experience, and he is the person who answers and the person who shows up.",
+      },
+      {
+        type: "p",
+        text: "Keeping your family warm comes first. If you are using space heaters while you wait, keep them well away from curtains, bedding and furniture, and never run a gas appliance, barbecue or generator indoors to heat the house.",
+      },
+      {
+        type: "p",
+        text: "No heat and not sure whether it can wait? Call Tom at 905-732-2791, day or night. For anything that is not urgent, you can also request a free quote and Tom will get back to you during regular hours.",
+      },
+    ],
+  },
+  {
     slug: "furnace-blowing-cold-air",
     contextLinks: [
       { text: "furnace", href: "/services/furnaces/" },
