@@ -1,6 +1,144 @@
 // Blog articles - one per service type. Used by BlogPage (index) and BlogPostPage.
 const _blogPosts = [
   {
+    slug: "furnace-installation-thorold",
+    contextLinks: [
+      { text: "furnace installation in Thorold", href: "/service-areas/thorold/furnace-repair/" },
+      { text: "high-efficiency furnace", href: "/services/furnaces/" },
+      { text: "signs your furnace needs replacing", href: "/blog/when-to-replace-your-furnace/" },
+    ],
+    title: "Furnace Installation in Thorold: Sizing, Venting and What Install Day Looks Like",
+    metaTitle: "Furnace Installation Thorold | What to Expect | FixAir",
+    metaDescription:
+      "Planning a furnace installation in Thorold? Sizing, PVC venting, the old chimney and what install day looks like. Call Tom at 905-732-2791.",
+    serviceSlug: "furnaces",
+    serviceName: "Furnaces",
+    image: "/blog/furnace-installation-thorold.jpg",
+    imageAlt: "A newly installed high-efficiency forced-air furnace with white PVC venting in the unfinished basement of an older Niagara home",
+    date: "2026-12-02",
+    readTime: "6 min read",
+    excerpt:
+      "Replacing a furnace in Thorold is not one-size-fits-all. A house near the canal and a newer home in Confederation Heights need different sizing and venting. Here is what to expect, from the first visit to install day.",
+    body: [
+      {
+        type: "p",
+        text: "Most people start thinking about furnace installation in Thorold the same way: the old unit has been limping along, the first real cold snap arrives, and the repair bills stop making sense. A new furnace is a big decision, and it goes much better when you know what a proper install involves before anyone shows up with a truck. This guide walks through the parts that matter most in Thorold homes: sizing, venting, what happens to the old chimney, and what install day actually looks like.",
+      },
+      {
+        type: "h2",
+        text: "Signs It Is Install Time, Not Repair Time",
+      },
+      {
+        type: "p",
+        text: "Not every struggling furnace needs replacing. A failed igniter, a dirty flame sensor or a worn blower capacitor are normal repairs on an otherwise healthy unit. Thorold furnace replacement starts to make sense when the problems stack up:",
+      },
+      {
+        type: "list",
+        items: [
+          "The furnace is old enough that parts are getting hard to find, and each winter brings a new repair.",
+          "A cracked heat exchanger or a failed main control on an older unit, where the repair is a large share of a new furnace.",
+          "Rooms that never heat evenly no matter what you adjust, often because the furnace no longer matches the house.",
+          "Heating bills creeping up year after year with no change in how you use the house.",
+          "An older mid-efficiency or standard-efficiency furnace venting into a chimney that is showing its age.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are on the fence, our article on the signs your furnace needs replacing goes into more detail. Tom will always tell you honestly if a repair is the smarter call.",
+      },
+      {
+        type: "h2",
+        text: "Sizing a Thorold Furnace Installation: Load Calculation, Not the Old Label",
+      },
+      {
+        type: "p",
+        text: "The most common mistake with a new furnace is copying the size off the old one. Many furnaces in older homes were oversized when they went in, and the house has changed since then: new windows, added insulation, a finished basement or an addition. An oversized furnace heats in short, noisy bursts, cycles on and off constantly, wears out sooner and leaves the house feeling uneven.",
+      },
+      {
+        type: "p",
+        text: "Thorold makes this especially important because the housing changes so much from street to street. The older homes in the downtown core near the canal and Front Street were built long before modern insulation, and many have had their heating changed several times over the decades. Post-war houses off Ormond Street and Pine Street sit in the middle. Newer homes in Confederation Heights and Rolling Meadows are tighter and better insulated, but they sit higher and more exposed to wind. A proper heat loss calculation looks at the actual house: square footage, insulation, windows, air leakage and which way it faces. That is how you end up with a furnace that runs long, steady, quiet cycles instead of short blasts.",
+      },
+      {
+        type: "p",
+        text: "Sizing also means checking the ductwork. A new high-efficiency furnace still has to push air through the ducts you already have, and undersized returns are common in older Thorold homes. Sometimes a small duct change on install day does more for comfort than the furnace itself.",
+      },
+      {
+        type: "h2",
+        text: "High-Efficiency Venting: PVC Through the Wall and What Happens to the Chimney",
+      },
+      {
+        type: "p",
+        text: "A modern high-efficiency furnace does not use the chimney. It burns cleanly enough that the exhaust is cool, so it vents through two white PVC pipes (one for fresh air in, one for exhaust out) that usually run through a basement wall or rim joist. It also produces condensate water, which needs a drain line to a floor drain or a small pump.",
+      },
+      {
+        type: "p",
+        text: "Where those pipes come out matters. They need proper clearance from windows, doors, gas meters and the ground, and they should sit above the usual snow line. On the higher, more exposed streets in Confederation Heights and along the escarpment, wind and drifting snow can block a poorly placed vent and shut the furnace down in the middle of a storm. Choosing a sheltered wall during installation prevents years of winter lockouts.",
+      },
+      {
+        type: "p",
+        text: "Then there is the old chimney. In many older Thorold homes, the furnace and a gas water heater share the same chimney. Once the furnace moves to PVC, the water heater is left venting on its own into a flue that was sized for two appliances. That can lead to poor draft and condensation inside the chimney. A good installer checks this every time and tells you the options, such as a chimney liner or a different venting setup for the water heater. It is easy to miss and it should never be skipped.",
+      },
+      {
+        type: "h2",
+        text: "What Install Day Looks Like, Start to Finish",
+      },
+      {
+        type: "p",
+        text: "A straightforward replacement in a basement with good access is often finished in a single day. Here is the usual order of work:",
+      },
+      {
+        type: "list",
+        items: [
+          "Protect the floors and the path from the door to the furnace.",
+          "Shut off the gas and power, then disconnect and remove the old furnace.",
+          "Set the new furnace and fit new transitions to the existing supply and return ducts.",
+          "Connect the gas line, run the PVC intake and exhaust, and install the condensate drain.",
+          "Wire the furnace and thermostat, then start it up and check gas pressure, combustion and airflow.",
+          "Make sure the water heater still vents properly if the furnace has left the chimney.",
+          "Walk you through the new furnace: filter size and location, how often to change it, and where the vent pipes are outside so you can keep them clear of snow.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Plan for no heat for part of the day. In December that is worth thinking about: keep doors closed, have a few extra blankets ready, and if you use a space heater, keep it well away from curtains and furniture.",
+      },
+      {
+        type: "h2",
+        text: "Booking a Thorold New Furnace and What to Have Ready",
+      },
+      {
+        type: "p",
+        text: "A little preparation makes the first visit and the quote much faster:",
+      },
+      {
+        type: "list",
+        items: [
+          "The make, model and age of your current furnace (the label is usually inside the lower door).",
+          "Any rooms that are always too hot or too cold.",
+          "Recent changes to the house: new windows, insulation, an addition or a finished basement.",
+          "Whether you also have central air, since the furnace and air conditioner work together and should be matched.",
+          "Clear access to the furnace and the outside wall where the vents will go.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Ask any installer whether your job needs a permit or inspection and who arranges it, and ask about rebates that may be available for a high-efficiency furnace at the time you buy. Programs change, so it is worth checking before you sign anything.",
+      },
+      {
+        type: "h2",
+        text: "Furnace Help in Thorold From Tom",
+      },
+      {
+        type: "p",
+        text: "FixAir is based in Welland and works on residential furnaces across Thorold, from the downtown core and Confederation Heights out to Port Robinson, Allanburg and Beaverdams. Tom is a residential HVAC technician with 25+ years of experience, and he is the one who sizes the system, installs it and answers the phone afterward. If you are weighing a high-efficiency furnace, he will give you a straight answer on whether to repair or replace.",
+      },
+      {
+        type: "p",
+        text: "Call Tom at 905-732-2791 for furnace help in Thorold, or request a free quote and he will get back to you. If your heat goes out before the new furnace is in, FixAir offers 24/7 emergency service.",
+      },
+    ],
+  },
+  {
     slug: "24-hour-furnace-repair-niagara",
     contextLinks: [
       { text: "24 hour furnace repair", href: "/services/emergency-repair/" },
