@@ -1,6 +1,136 @@
 // Blog articles - one per service type. Used by BlogPage (index) and BlogPostPage.
 const _blogPosts = [
   {
+    "slug": "no-heat-calls-niagara-falls",
+    "contextLinks": [
+      {
+        "text": "furnace repair in Niagara Falls",
+        "href": "/service-areas/niagara-falls/furnace-repair/"
+      },
+      {
+        "text": "furnace blowing cold air",
+        "href": "/blog/furnace-blowing-cold-air/"
+      },
+      {
+        "text": "24/7 emergency service",
+        "href": "/services/emergency-repair/"
+      }
+    ],
+    "title": "The Most Common No-Heat Calls in Niagara Falls Homes",
+    "metaTitle": "Furnace Repair Niagara Falls | Common No-Heat Calls | FixAir",
+    "metaDescription": "Furnace repair in Niagara Falls: the igniter, flame sensor, pressure switch and filter faults behind most no-heat calls. Call Tom at 905-732-2791.",
+    "serviceSlug": "furnaces",
+    "serviceName": "Furnaces",
+    "image": "/blog/no-heat-calls-niagara-falls.jpg",
+    "imageAlt": "An older forced-air gas furnace with its front panel off in a brick basement in winter, burners lit, a dusty filter and a flashlight on the floor",
+    "date": "2026-12-04",
+    "readTime": "6 min read",
+    "excerpt": "When the furnace quits on a cold Niagara Falls night, the cause is usually one of a handful of parts. Here are the no-heat problems Tom sees most, what you can safely check yourself, and when to stop and call.",
+    "body": [
+      {
+        "type": "p",
+        "text": "The first hard cold snap of December is when furnaces show their weak spots. A part that limped through October and November finally gives up, and the house starts cooling down overnight. Most calls for furnace repair in Niagara Falls come down to the same short list of faults, and knowing them helps you describe the problem, rule out the simple stuff and decide when it is time to call Tom."
+      },
+      {
+        "type": "h2",
+        "text": "Why No-Heat Calls Spike in December"
+      },
+      {
+        "type": "p",
+        "text": "A furnace that ran a few short cycles a day in the fall suddenly runs for hours at a time. That extra workload exposes worn igniters, dirty sensors and clogged filters all at once. Niagara Falls adds its own twist: much of the housing stock is older. The brick homes and post-war bungalows off Victoria Avenue, Lundy's Lane and in the Stamford area often have furnaces that were replaced once or twice over the decades, and duplexes and converted houses sometimes run more than one furnace or share tight mechanical rooms. Wet, mild spells between cold snaps also bring moisture and corrosion into play."
+      },
+      {
+        "type": "h2",
+        "text": "Igniter and Flame Sensor Faults"
+      },
+      {
+        "type": "p",
+        "text": "Most modern gas furnaces light with a hot surface igniter, a small element that glows bright orange before the gas valve opens. Igniters are fragile and wear out with use, so a cracked or weak igniter is one of the most common no-heat repairs in Niagara Falls homes. The typical sign: the inducer fan starts, you hear clicking, but the burners never light and the furnace eventually locks out."
+      },
+      {
+        "type": "p",
+        "text": "The flame sensor is the other usual suspect. It is a thin metal rod that proves to the control board that there is a flame. When it gets coated with residue, the board cannot see the flame and shuts the gas off a few seconds after lighting. If your furnace lights, runs for a moment, then shuts down and tries again, a dirty flame sensor is high on the list. Cleaning or replacing it is a quick job for a technician, and it is worth having it checked properly rather than scraping it yourself."
+      },
+      {
+        "type": "h2",
+        "text": "Pressure Switch Problems and Blocked Vents"
+      },
+      {
+        "type": "p",
+        "text": "High-efficiency furnaces vent through two white PVC pipes on the side of the house. Before the furnace lights, a pressure switch confirms that the inducer fan is moving air through those pipes. If anything blocks them, the switch will not close and the furnace will not fire."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Snow drifts or ice building up around the intake and exhaust pipes outside.",
+          "A frozen or plugged condensate drain, which can back water up into the pressure switch tubing.",
+          "Cracked or water-filled pressure switch hoses on older units.",
+          "A failing inducer motor that no longer moves enough air.",
+          "Birds, wasps or debris in the pipes after a season of sitting idle."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "On the side streets where houses sit close together, vent pipes often end up in narrow side yards where snow piles up and does not melt. Checking that both pipes are clear after a storm is one of the easiest ways to avoid a no-heat call."
+      },
+      {
+        "type": "h2",
+        "text": "Dirty Filters and Overheating Shutdowns"
+      },
+      {
+        "type": "p",
+        "text": "A clogged filter is the simplest cause of a furnace that runs but does not heat well. When air cannot get through, heat builds up inside the furnace and the high-limit switch shuts the burners off to protect the heat exchanger. The blower keeps running, so you may feel cool air at the vents. If that sounds familiar, our article on a furnace blowing cold air walks through the other causes too."
+      },
+      {
+        "type": "p",
+        "text": "Filters in homes with pets, renovations or a lot of cooking load up faster than the package suggests. In a busy household or a duplex where the furnace serves more than one unit, checking the filter monthly in winter is a good habit. Closing too many supply registers to heat only part of the house can cause the same overheating problem."
+      },
+      {
+        "type": "h2",
+        "text": "No Heat in Niagara Falls: What to Check Before You Call"
+      },
+      {
+        "type": "p",
+        "text": "A few safe checks can save you a service call or at least help Tom arrive with the right parts:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Make sure the thermostat is set to Heat, set a few degrees above room temperature, and has fresh batteries if it uses them.",
+          "Check that the furnace power switch (it looks like a light switch near the unit) is on and the breaker has not tripped.",
+          "Look at the filter and replace it if it is grey or clogged.",
+          "Confirm the front panel is fully seated, since a loose panel can keep the furnace from starting.",
+          "Clear snow and ice away from the PVC intake and exhaust pipes outside.",
+          "Note any flashing light on the control board through the small window in the panel, and count the flashes."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "When to Stop and Call"
+      },
+      {
+        "type": "p",
+        "text": "If those checks do not bring the heat back, leave the rest to a technician. Repeatedly resetting a furnace that keeps locking out can hide the real problem and can be unsafe. Stop and call right away if you smell gas, hear loud banging when the burners light, see scorching around the furnace, or your carbon monoxide alarm goes off. For a gas smell or a CO alarm, get everyone out of the house first and call 911 or your gas utility from outside."
+      },
+      {
+        "type": "p",
+        "text": "When you call, it helps to share what the furnace does: whether the inducer fan starts, whether the burners light and for how long, and what the status light is doing. That turns a vague no-heat call into a focused repair."
+      },
+      {
+        "type": "h2",
+        "text": "Furnace Repair in Niagara Falls From Tom"
+      },
+      {
+        "type": "p",
+        "text": "FixAir is based in Welland and works on residential furnaces across Niagara Falls, from the older streets around Victoria Avenue and Lundy's Lane to Stamford and Chippawa. Tom is the technician who diagnoses the problem, explains what failed and gives you a straight answer on the repair before any work starts."
+      },
+      {
+        "type": "p",
+        "text": "Call Tom at 905-732-2791 for furnace help in Niagara Falls, or request a free quote online. If your heat goes out on a cold night, FixAir offers 24/7 emergency service."
+      }
+    ]
+  },
+  {
     slug: "furnace-installation-thorold",
     contextLinks: [
       { text: "furnace installation in Thorold", href: "/service-areas/thorold/furnace-repair/" },
