@@ -116,9 +116,9 @@ const _cityServices = [
     service: "Furnace Repair",
     parentService: "furnaces",
     image: "/blog/furnace-replacing.jpg",
-    metaTitle: "Furnace Repair St. Catharines | Same-Day No-Heat",
+    metaTitle: "Furnace Repair St. Catharines | 24/7 No-Heat Help | FixAir",
     metaDescription:
-      "Furnace repair for St. Catharines homes, from century houses in Port Dalhousie to newer builds near Brock. Licensed tech, 25+ years. Call 905-732-2791.",
+      "No heat in St. Catharines? Tom repairs gas furnaces from Port Dalhousie to Glenridge, with a 24/7 emergency line. Call 905-732-2791 or get a free quote.",
     h1: "Furnace Repair in St. Catharines",
     intro:
       "St. Catharines has the widest range of housing in Niagara, and furnace faults here vary just as much. Tom repairs residential gas furnaces across the city, from heritage homes in Port Dalhousie to the newer subdivisions around Brock.",
@@ -257,9 +257,9 @@ const _cityServices = [
     service: "Furnace Repair",
     parentService: "furnaces",
     image: "/blog/furnace-wont-start.jpg",
-    metaTitle: "Furnace Repair Niagara Falls | Same-Day No-Heat",
+    metaTitle: "Furnace Repair Niagara Falls | 24/7 No-Heat Help | FixAir",
     metaDescription:
-      "Furnace repair for Niagara Falls homes in Stamford, Drummondville and Chippawa. 24/7 emergency. Call Tom: 905-732-2791.",
+      "No heat in Niagara Falls? Tom repairs gas furnaces in Stamford, Drummondville and Chippawa. 24/7 emergency line. Call 905-732-2791 or get a free quote.",
     h1: "Furnace Repair in Niagara Falls",
     intro:
       "Most of the residential housing in Niagara Falls sits well away from the tourist strip, in established neighbourhoods where the furnaces are getting old. Tom repairs residential gas furnaces across Stamford, Drummondville, Chippawa, Mount Carmel and the Lundy's Lane area.",

@@ -366,10 +366,10 @@ export const locations = [
     slug: 'haldimand-county',
     name: 'Haldimand County',
     tagline: 'Just beyond Niagara',
-    metaTitle: 'Haldimand County HVAC | Furnace & AC Repair | FixAir',
+    metaTitle: 'Haldimand County AC & Furnace Repair | Caledonia | FixAir',
     metaDescription:
-      'Furnace and AC repair across Haldimand County: Dunnville, Caledonia, Cayuga, Hagersville and Jarvis. Licensed local HVAC. Call Tom: 905-732-2791.',
-    h1: 'Residential HVAC Services in Haldimand County',
+      'AC and furnace repair, installation and service in Caledonia, Dunnville, Cayuga, Hagersville and Jarvis. Call Tom: 905-732-2791 or get a free quote.',
+    h1: 'Air Conditioner and Furnace Service in Haldimand County',
     intro:
       'Just beyond the Niagara border, Haldimand County homeowners count on FixAir for honest furnace and air conditioning repair, installation and service from a local specialist.',
     localDetail: [

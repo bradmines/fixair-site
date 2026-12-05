@@ -136,6 +136,9 @@ const _blogPosts = [
       { text: "furnace installation in Thorold", href: "/service-areas/thorold/furnace-repair/" },
       { text: "high-efficiency furnace", href: "/services/furnaces/" },
       { text: "signs your furnace needs replacing", href: "/blog/when-to-replace-your-furnace/" },
+      { text: "how often to clean air ducts", href: "/blog/how-often-should-you-clean-ducts/" },
+      { text: "furnace repair in St. Catharines", href: "/service-areas/st-catharines/furnace-repair/" },
+      { text: "furnace repair in Niagara Falls", href: "/service-areas/niagara-falls/furnace-repair/" },
     ],
     title: "Furnace Installation in Thorold: Sizing, Venting and What Install Day Looks Like",
     metaTitle: "Furnace Installation Thorold | What to Expect | FixAir",
@@ -190,7 +193,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Sizing also means checking the ductwork. A new high-efficiency furnace still has to push air through the ducts you already have, and undersized returns are common in older Thorold homes. Sometimes a small duct change on install day does more for comfort than the furnace itself.",
+        text: "Sizing also means checking the ductwork. A new high-efficiency furnace still has to push air through the ducts you already have, and undersized returns are common in older Thorold homes. Sometimes a small duct change on install day does more for comfort than the furnace itself. If you are also wondering whether the ducts need cleaning, here is how often to clean air ducts and when it actually helps.",
       },
       {
         type: "h2",
@@ -264,7 +267,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Call Tom at 905-732-2791 for furnace help in Thorold, or request a free quote and he will get back to you. If your heat goes out before the new furnace is in, FixAir offers 24/7 emergency service.",
+        text: "Call Tom at 905-732-2791 for furnace help in Thorold, or request a free quote and he will get back to you. If your heat goes out before the new furnace is in, FixAir offers 24/7 emergency service. Tom also does furnace repair in St. Catharines and furnace repair in Niagara Falls.",
       },
     ],
   },
@@ -274,6 +277,9 @@ const _blogPosts = [
       { text: "24 hour furnace repair", href: "/services/emergency-repair/" },
       { text: "furnace repair in Welland", href: "/service-areas/welland/furnace-repair/" },
       { text: "furnace won't turn on", href: "/blog/furnace-wont-turn-on/" },
+      { text: "St. Catharines", href: "/service-areas/st-catharines/furnace-repair/" },
+      { text: "Niagara Falls", href: "/service-areas/niagara-falls/furnace-repair/" },
+      { text: "Haldimand County", href: "/service-areas/haldimand-county/" },
     ],
     title: "24 Hour Furnace Repair in Niagara: What Counts as an Emergency",
     metaTitle: "24 Hour Furnace Repair Niagara | Emergency Guide | FixAir",
@@ -1320,6 +1326,7 @@ const _blogPosts = [
     contextLinks: [
       { text: "furnace", href: "/services/furnaces/" },
       { text: "air conditioner", href: "/services/air-conditioners/" },
+      { text: "how often you should clean your air ducts", href: "/blog/how-often-should-you-clean-ducts/" },
     ],
     title: "Why an Annual HVAC Tune-Up Saves You Money",
     metaTitle: "Why an Annual HVAC Tune-Up Saves Money | FixAir",
@@ -1377,7 +1384,7 @@ const _blogPosts = [
       },
       {
         type: "p",
-        text: "Tom at FixAir provides thorough, honest maintenance on furnaces and air conditioners across Niagara. Book a tune-up before the season turns and keep your system running its best: call Tom to get on the schedule.",
+        text: "Tom at FixAir provides thorough, honest maintenance on furnaces and air conditioners across Niagara. Book a tune-up before the season turns and keep your system running its best: call Tom to get on the schedule. Dusty vents? Here is how often you should clean your air ducts.",
       },
     ],
   },
@@ -1934,9 +1941,9 @@ const _blogPosts = [
       { text: "furnace", href: "/services/furnaces/" },
     ],
     title: "How Often Should You Get Your Ducts Cleaned? The Honest Answer",
-    metaTitle: "How Often Should You Clean Air Ducts? | FixAir",
+    metaTitle: "How Often Should You Clean Air Ducts? Honest Answer | FixAir",
     metaDescription:
-      "Most companies say every 2-3 years. What the evidence actually says, and when duct cleaning helps. Call Tom: 905-732-2791.",
+      "How often do air ducts need cleaning? Most homes do fine every 3 to 5 years. Signs it helps and when to skip it. Ask Tom: 905-732-2791.",
     serviceSlug: "duct-cleaning",
     serviceName: "Air Ducts",
     image: "/blog/duct-cleaning.jpg",
